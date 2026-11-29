@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T08:53:13.698Z",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:41:44.804Z",
   "label": "趋势词快照",
   "note": "仅表示这些词在近期公开网页的搜索结果中出现过，不代表搜索量、销量或增长趋势；使用前请自行判断。",
   "provider": {
@@ -16,18 +16,12 @@
           "id": "consumer-electronics",
           "name": "Consumer electronics & accessories",
           "status": "ok",
-          "sources_seen": 17,
-          "rejected_terms": 0,
-          "rejected_reasons": {},
+          "sources_seen": 16,
+          "rejected_terms": 1,
+          "rejected_reasons": {
+            "term_not_in_evidence": 1
+          },
           "terms": [
-            {
-              "term": "USB Mini Humidifier",
-              "evidence": "Trending smart home electronics & tech gadgets on TikTok Shop this week include USB Mini Humidifier with 2 Mist Modes",
-              "signal": "stated_trending",
-              "source_url": "https://www.sellthetrend.com/niche/electronics-and-tech-gadgets",
-              "source_title": "Best Trending Smart Home Electronics & Tech Gadgets to Dropship (Weekly Updated List) | Sell The Trend",
-              "published_date": "2026-11-22"
-            },
             {
               "term": "wireless earbuds",
               "evidence": "If you're looking for the highest quality wireless earbuds, you can't go wrong with the Sony WF-1000XM6",
@@ -35,14 +29,6 @@
               "source_url": "https://mashable.com/roundup/best-wireless-earbuds-expert-approved-2026",
               "source_title": "The best wireless earbuds of 2026, tested and loved by experts | Mashable",
               "published_date": "2026-11-24"
-            },
-            {
-              "term": "Bluetooth headphones",
-              "evidence": "🎧🔥 PREMIUM BLUETOOTH HEADPHONES – DIRECT IMPORT FROM CHINA",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/reel/DgOa1XEKnCb",
-              "source_title": "Avneet China on Instagram: \"🎧🔥 PREMIUM BLUETOOTH HEADPHONES – DIRECT IMPORT FROM CHINA 🇨🇳 Upgrade your audio game with premium-q…\"",
-              "published_date": "2026-11-27"
             },
             {
               "term": "Bluetooth controller",
@@ -53,35 +39,44 @@
               "published_date": "2026-11-22"
             },
             {
-              "term": "smart ring",
-              "evidence": "From a smart ring for AI memos to a tiny button-pressing robot",
+              "term": "smart bird feeders",
+              "evidence": "Smart Bird Feeders – A perfect gadget for nature lovers.",
               "signal": "mentioned",
-              "source_url": "https://www.wsj.com/tech/personal-tech/tech-gift-guide-holiday-2026-1a021f58",
-              "source_title": "The Top 15 Gadgets for Holiday Gifts at Every Price Point - WSJ",
-              "published_date": "2026-11-22"
+              "source_url": "https://www.instagram.com/p/DgRGLM9FA1m",
+              "source_title": "Brandz Magazine on Instagram: \"🎁 The Best Tech Gadgets to Buy This Holiday Season! 🚀 Looking for the perfect tech gift this holiday…\"",
+              "published_date": "2026-11-28"
             },
             {
-              "term": "indoor camera",
-              "evidence": "the launch of the Tapo C825, a 2K indoor camera with one-tap, hands-free video calling",
+              "term": "health trackers",
+              "evidence": "Health Trackers – Keep an eye on fitness and daily wellness.",
               "signal": "mentioned",
-              "source_url": "https://www.businesswire.com/newsroom/industry/technology/consumer-electronics",
-              "source_title": "Consumer Electronics Breaking News and Press Releases",
-              "published_date": "2026-11-26"
+              "source_url": "https://www.instagram.com/p/DgRGLM9FA1m",
+              "source_title": "Brandz Magazine on Instagram: \"🎁 The Best Tech Gadgets to Buy This Holiday Season! 🚀 Looking for the perfect tech gift this holiday…\"",
+              "published_date": "2026-11-28"
             },
             {
-              "term": "E Ink reader",
-              "evidence": "The Xteink X4 Pro is a tiny E Ink reader that weighs 72g and clips magnetically to your phone.",
+              "term": "slushy machines",
+              "evidence": "Slushy Machines – Bring fun and creativity to your kitchen.",
               "signal": "mentioned",
-              "source_url": "https://thegadgetflow.com/blog/coolest-gadgets",
-              "source_title": "Coolest Gadgets 2026: The innovations that made me pause",
-              "published_date": "2026-11-24"
+              "source_url": "https://www.instagram.com/p/DgRGLM9FA1m",
+              "source_title": "Brandz Magazine on Instagram: \"🎁 The Best Tech Gadgets to Buy This Holiday Season! 🚀 Looking for the perfect tech gift this holiday…\"",
+              "published_date": "2026-11-28"
             },
             {
-              "term": "wireless charging",
-              "evidence": "2026 NEW Best Selling TWS Earbuds Galaxy Buds Live High End Version With Bluetooth 5 0 XKW83 And Wireless Charging",
-              "signal": "stated_trending",
-              "source_url": "https://tech.dhgate.com/how-to-choose-samsung-galaxy-buds-for-your-ears-listening-style-and-phone",
-              "source_title": "How to Choose Samsung Galaxy Buds for Your Ears, Listening Style and Phone – Tech"
+              "term": "power banks",
+              "evidence": "It’s covering everything from power banks and headphones to TVs, laptops and more.",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/whichuk/posts/5-tech-products-our-which-tech-editor-would-never-buy-want-to-know-what-she-woul/1606062564888616",
+              "source_title": "Which? on Facebook: \"5 tech products our Which? Tech editor would never buy. Want to know what she would buy? She’s pulle…\"",
+              "published_date": "2026-11-23"
+            },
+            {
+              "term": "USB-C hubs",
+              "evidence": "There are three accessories in the collection, which include two USB-C hubs",
+              "signal": "mentioned",
+              "source_url": "https://www.gearpatrol.com/audio/best-tech-audio-hi-fi-releases-2026-november-week-4",
+              "source_title": "The Best New Gadgets and Hi-Fi Releases of 2026 (Updated)",
+              "published_date": "2026-11-27"
             }
           ]
         },
@@ -89,70 +84,71 @@
           "id": "home-kitchen",
           "name": "Home & kitchen",
           "status": "ok",
-          "sources_seen": 18,
+          "sources_seen": 19,
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [
             {
               "term": "kitchen shears",
-              "evidence": "Can Openers (9) · Kitchen Shears (20) · Utensils (219)",
+              "evidence": "A set of kitchen shears for 65% off that'll handle SO many quick (and now-safe) tasks in the kitchen",
               "signal": "mentioned",
-              "source_url": "https://www.qvc.com/c/kitchen-and-food/kitchen-tools/-/pjry/c.html",
-              "source_title": "Kitchen Gadgets & Cooking Tools | Essential Kitchen Tools - QVC.com",
+              "source_url": "https://www.buzzfeed.com/elizabethlilly/kitchen-essentials-cyber-week-deals",
+              "source_title": "28 Kitchen Essentials On Sale Cyber Week",
               "published_date": "2026-11-27"
             },
             {
-              "term": "cookie press",
-              "evidence": "the Wear-Ever Cookie Gun is a turn-of-the-century cookie press that vintage-loving bakers love to get their hands on",
-              "signal": "mentioned",
-              "source_url": "https://shopping.yahoo.com/home-garden/kitchen/articles/unique-kitchen-gadget-boomers-remember-020000382.html",
-              "source_title": "The Unique Kitchen Gadget Boomers Will Remember That We Want Back In Our Homes",
-              "published_date": "2026-11-22"
-            },
-            {
-              "term": "crockpot",
-              "evidence": "the crockpot takes home the gold for the most popular kitchen gadget across the US",
-              "signal": "stated_trending",
-              "source_url": "https://suretyfirst.com/blog/kitchen-gadgets-by-state",
-              "source_title": "The Most Popular Kitchen Gadget of 2021 in Every State | Surety First",
-              "published_date": "2026-11-24"
-            },
-            {
-              "term": "ice cream maker",
-              "evidence": "Some other interesting winners include Alaska’s ice cream maker",
-              "signal": "mentioned",
-              "source_url": "https://suretyfirst.com/blog/kitchen-gadgets-by-state",
-              "source_title": "The Most Popular Kitchen Gadget of 2021 in Every State | Surety First",
-              "published_date": "2026-11-24"
-            },
-            {
-              "term": "meat thermometer",
-              "evidence": "0.5 Sec Instant Read Meat Thermometer Digital for Cooking",
-              "signal": "mentioned",
-              "source_url": "https://www.youtube.com/watch?v=CEDZt3pXCGA",
-              "source_title": "Top 5 Best-Selling Kitchen Gadgets You Need"
-            },
-            {
               "term": "knife set",
-              "evidence": "4 Astercook Knife Set",
+              "evidence": "the real star of HexClad's Black Friday sale is this 7-piece knife set, currently 52% off",
               "signal": "mentioned",
-              "source_url": "https://www.youtube.com/watch?v=CEDZt3pXCGA",
-              "source_title": "Top 5 Best-Selling Kitchen Gadgets You Need"
+              "source_url": "https://shopping.yahoo.com/home-garden/kitchen/articles/only-kitchen-sales-worth-shopping-140000648.html",
+              "source_title": "These Are the Only Kitchen Sales Worth Shopping This Black Friday",
+              "published_date": "2026-11-27"
             },
             {
-              "term": "sponge holder",
-              "evidence": "Cisily Sponge Holder for Kitchen Sink",
+              "term": "pressure cookers",
+              "evidence": "Instant Pot pressure cookers are on sale at Amazon",
               "signal": "mentioned",
-              "source_url": "https://www.youtube.com/watch?v=CEDZt3pXCGA",
-              "source_title": "Top 5 Best-Selling Kitchen Gadgets You Need"
+              "source_url": "https://nypost.com/shopping/black-friday-kitchen-appliances-deals-2026",
+              "source_title": "Black Friday kitchen and appliance deals sliced up to 70% off",
+              "published_date": "2026-11-27"
             },
             {
-              "term": "storage bins",
-              "evidence": "A set of clear storage bins brings order to any area of your house that needs it",
+              "term": "automatic pot stirrer",
+              "evidence": "StirMate Automatic Pot Stirrer — $89.99",
               "signal": "mentioned",
-              "source_url": "https://www.buzzfeed.com/bykitstone/organize-cluttered-corners-cabinets-drawers",
-              "source_title": "27 Genius Organizers For Cluttered Cabinets And Drawers",
-              "published_date": "2026-11-21"
+              "source_url": "https://techcrunch.com/2026/11/26/6-kitchen-gadgets-that-make-adulting-feel-easier",
+              "source_title": "6 kitchen gadgets that make adulting feel easier | TechCrunch",
+              "published_date": "2026-11-26"
+            },
+            {
+              "term": "immersion blender",
+              "evidence": "Vitamix 5-Speed Immersion Blender — $144.95 $169.95 (save $25)",
+              "signal": "mentioned",
+              "source_url": "https://mashable.com/life/black-friday-best-kitchen-deals-2026",
+              "source_title": "Black Friday kitchen deals: Take up to 45% off Ninja, Stanley, Owala | Mashable",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "food containers",
+              "evidence": "From insulated lunch bags to handy food containers, Bentgo has lunchtime covered",
+              "signal": "mentioned",
+              "source_url": "https://nypost.com/shopping/black-friday-kitchen-appliances-deals-2026",
+              "source_title": "Black Friday kitchen and appliance deals sliced up to 70% off",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "air fryers",
+              "evidence": "✅ Smart Air Fryers – ✅ Automatic Pot Stirrers – ✅ Electric Pasta Makers",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/61557376041801/posts/top-kitchen-gadget-actually-worth-it-restocked-restockwithme-restock-kitchengadg/122323608596245868",
+              "source_title": "Top kitchen gadget actually worth it #RESTOCKED #restockwithme ..."
+            },
+            {
+              "term": "vacuum sealers",
+              "evidence": "Vacuum Sealers – Multi-Function Blenders.",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/61557376041801/posts/top-kitchen-gadget-actually-worth-it-restocked-restockwithme-restock-kitchengadg/122323608596245868",
+              "source_title": "Top kitchen gadget actually worth it #RESTOCKED #restockwithme ..."
             }
           ]
         },
@@ -160,17 +156,17 @@
           "id": "beauty-personal-care",
           "name": "Beauty & personal care",
           "status": "ok",
-          "sources_seen": 16,
+          "sources_seen": 18,
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [
             {
-              "term": "face mask",
-              "evidence": "Biodance's internet-viral face mask really lives up to the hype.",
-              "signal": "stated_trending",
-              "source_url": "https://www.whowhatwear.com/beauty/best-fall-beauty-products",
-              "source_title": "We Have the Data: The 53 Fall Beauty Products Who What Wear Readers Loved the Most This Season",
-              "published_date": "2026-11-21"
+              "term": "LED face mask",
+              "evidence": "LED face masks are everywhere right now, promising to blast away acne and smooth out fine lines with nothing but wavelengths of light.",
+              "signal": "mentioned",
+              "source_url": "https://patient.info/features/skin-conditions/are-your-beauty-products-safe-how-to-spot-fake-makeup-and-skincare",
+              "source_title": "How to spot fake makeup and skincare products",
+              "published_date": "2026-11-23"
             },
             {
               "term": "retinol cream",
@@ -178,6 +174,14 @@
               "signal": "mentioned",
               "source_url": "https://www.nytimes.com/wirecutter/deals-highlights/black-friday-beauty-deals-2026",
               "source_title": "All the Very Best Black Friday Beauty Deals | Reviews by Wirecutter",
+              "published_date": "2026-11-23"
+            },
+            {
+              "term": "glycolic acid",
+              "evidence": "From anti-ageing to skin colour blemishes and acne, glycolic acid has become a trusted staple in many skincare routines.",
+              "signal": "mentioned",
+              "source_url": "https://patient.info/features/skin-conditions/are-your-beauty-products-safe-how-to-spot-fake-makeup-and-skincare",
+              "source_title": "How to spot fake makeup and skincare products",
               "published_date": "2026-11-23"
             },
             {
@@ -189,42 +193,36 @@
               "published_date": "2026-11-23"
             },
             {
-              "term": "Snail Mucin",
-              "evidence": "The repurchased for me are the Snail Mucin for hydration, and Ceramide Skin Barrier Moisturizer.",
+              "term": "neck cream",
+              "evidence": "StriVectin’s TL Advanced Tightening Neck Cream has been a fan favorite since its 2014 launch",
               "signal": "mentioned",
-              "source_url": "https://www.reddit.com/r/SkinbarrierLovers/comments/1y4yvl6/need_some_kbeauty_finds_which_top_korean_skincare",
-              "source_title": "Need some K-beauty finds! Which top korean skincare brands have ..."
+              "source_url": "https://www.newbeauty.com/view/best-beauty-products-at-costco",
+              "source_title": "25 Best Beauty Products at Costco Right Now (2026)",
+              "published_date": "2026-11-25"
             },
             {
-              "term": "hair dryer",
-              "evidence": "This high-priced hair dryer has consistently been our favorite since 2016.",
+              "term": "micellar water",
+              "evidence": "A bottle of Garnier micellar water that does it all.",
               "signal": "mentioned",
-              "source_url": "https://www.nytimes.com/wirecutter/deals-highlights/black-friday-beauty-deals-2026?eafs_enabled=false",
-              "source_title": "All the Very Best Black Friday Beauty Deals | Reviews by Wirecutter",
-              "published_date": "2026-11-23"
+              "source_url": "https://shopping.yahoo.com/beauty/articles/30-beauty-products-good-ll-070102141.html",
+              "source_title": "30 Beauty Products So Good, They’ll Make You A Repeat Customer For Life",
+              "published_date": "2026-11-25"
             },
             {
-              "term": "makeup brushes",
-              "evidence": "At Camera Ready Cosmetics we offer the best quality pro-approved makeup brushes from Bdellium, Sigma, MYKITCO, and more.",
+              "term": "scalp massager",
+              "evidence": "(beauty tools, beauty essentials, dry brush, scalp massager, reusable makeup remover pad",
               "signal": "mentioned",
-              "source_url": "https://camerareadycosmetics.com/es/blogs/news/tagged/category-skincare",
-              "source_title": "Blog – Category_Skincare – Camera Ready Cosmetics",
-              "published_date": "2026-11-24"
-            },
-            {
-              "term": "hair mask",
-              "evidence": "A Japanese hair mask for anyone in need of a major reset.",
-              "signal": "mentioned",
-              "source_url": "https://www.buzzfeed.com/annefelicitas/game-changing-products-sephora-beauty-routine-an",
-              "source_title": "27 Game-Changing Products From Sephora Your Beauty Routine Is Totally Missing Out On",
+              "source_url": "https://www.instagram.com/reel/DgPlJUgPIN2",
+              "source_title": "Shivani | UGC creator ✨ on Instagram: \"Beauty tools I regret NOT buying sooner! ✨ Save this for your next beauty haul and comment “TOOLS” f…\"",
               "published_date": "2026-11-27"
             },
             {
-              "term": "blow dry brushes",
-              "evidence": "blow dry brushes, flat irons, curling wands, air stylers, round brushes, hot brushes, diffusers, crimpers and straightening brushes",
-              "signal": "stated_trending",
-              "source_url": "https://www.facebook.com/ellebangs/posts/hair-tools-or-makeup-palettes-pick-one/1744930997024855",
-              "source_title": "Hair tools or makeup palettes? Pick one! - Facebook"
+              "term": "wax stick",
+              "evidence": "Oribe’s Supershine Smoothing Wax Stick tames frizz while adding shine for a sleek finish.",
+              "signal": "mentioned",
+              "source_url": "https://smagazineofficial.com/beauty/best-in-beauty-the-top-makeup-fragrance-hair-and-skincare-products-of-2026-1125631110",
+              "source_title": "Best in Beauty: The Top Makeup, Fragrance, Hair and Skincare Products of 2026 - S Magazine",
+              "published_date": "2026-11-25"
             }
           ]
         },
@@ -232,70 +230,68 @@
           "id": "fitness-outdoor",
           "name": "Fitness & outdoor",
           "status": "ok",
-          "sources_seen": 17,
+          "sources_seen": 10,
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [
             {
+              "term": "gym tank top",
+              "evidence": "Workout long sleeve tops, gym tank top, non-scrunch gym shorts",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/discover/what-gym-clothes-are-best-for-workout",
+              "source_title": "What Gym Clothes Are Best for Workout | TikTok"
+            },
+            {
+              "term": "gym shorts",
+              "evidence": "Workout long sleeve tops, gym tank top, non-scrunch gym shorts",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/discover/what-gym-clothes-are-best-for-workout",
+              "source_title": "What Gym Clothes Are Best for Workout | TikTok"
+            },
+            {
+              "term": "sports bras",
+              "evidence": "Various items are displayed including Nike t-shirts, Nike sports bras, Adidas long-sleeve tops, leggings, jackets, and shorts in colors like",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/RichmondCentreDerry/videos/look-good-lift-heavy-spend-less-on-your-next-gym-fit-this-black-friday-weekend/2238034963722589",
+              "source_title": "‍♀️LOOK GOOD. LIFT HEAVY. Spend less on your next gym fit this ..."
+            },
+            {
+              "term": "leggings",
+              "evidence": "Various items are displayed including Nike t-shirts, Nike sports bras, Adidas long-sleeve tops, leggings, jackets, and shorts in colors like",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/RichmondCentreDerry/videos/look-good-lift-heavy-spend-less-on-your-next-gym-fit-this-black-friday-weekend/2238034963722589",
+              "source_title": "‍♀️LOOK GOOD. LIFT HEAVY. Spend less on your next gym fit this ..."
+            },
+            {
+              "term": "thick square yoga mat",
+              "evidence": "A thick square yoga mat is more than just a piece of exercise equipment; it is an invitation to explore your practice without boundarie",
+              "signal": "mentioned",
+              "source_url": "https://www.huggermugger.com/blogs/yoga-gear/selecting-the-best-thick-square-yoga-mat-for-your-home-practice",
+              "source_title": "Best Thick Square Yoga Mat: Top Picks for Home Practice – Hugger Mugger"
+            },
+            {
               "term": "adjustable dumbbells",
-              "evidence": "We Found the 5 Best Adjustable Dumbbells",
+              "evidence": "Smart resistance systems can replace entire cable stations, adjustable dumbbells can cover serious strength work in a small footprint",
               "signal": "mentioned",
-              "source_url": "https://www.menshealth.com/fitness/a74545032/black-friday-fitness-editor-picks-2026",
-              "source_title": "A Fitness Editor’s Favorite Black Friday Deals on Training Gear",
-              "published_date": "2026-11-27"
+              "source_url": "https://www.muscleandfitness.com/features/feature-gear/13-best-high-tech-home-gym-products-and-fitness-gear",
+              "source_title": "13 Best High-Tech Home Gym Products and Fitness Gear - Muscle & Fitness",
+              "published_date": "2026-11-23"
             },
             {
-              "term": "vibration plates",
-              "evidence": "Vibration Plates to Amplify Your Recovery",
-              "signal": "mentioned",
-              "source_url": "https://www.menshealth.com/fitness/a74545032/black-friday-fitness-editor-picks-2026",
-              "source_title": "A Fitness Editor’s Favorite Black Friday Deals on Training Gear",
-              "published_date": "2026-11-27"
-            },
-            {
-              "term": "walking shoes",
-              "evidence": "Get Yourself a Pair of Walking Shoes",
-              "signal": "mentioned",
-              "source_url": "https://www.menshealth.com/fitness/a74545032/black-friday-fitness-editor-picks-2026",
-              "source_title": "A Fitness Editor’s Favorite Black Friday Deals on Training Gear",
-              "published_date": "2026-11-27"
-            },
-            {
-              "term": "yoga mat",
-              "evidence": "a Manduka PRO Yoga Mat or Bala Bangles makes much more sense",
+              "term": "adjustable kettlebell",
+              "evidence": "RitFit Rubber Hex Dumbbells, a REP Fitness Adjustable Kettlebell, or a TRX Suspension Training System adds real training capability",
               "signal": "mentioned",
               "source_url": "https://www.active.com/fitness/articles/2026-best-gifts-for-fitness-enthusiasts",
               "source_title": "15 Best Gifts for Fitness Enthusiasts in 2026… | ACTIVE.com",
               "published_date": "2026-11-24"
             },
             {
-              "term": "foam roller",
-              "evidence": "#3 AEKE S1 Pro Smart Home Gym + Foam Roller",
+              "term": "yoga mat",
+              "evidence": "a Manduka PRO Yoga Mat or Bala Bangles makes much more sense than a lifting belt or heavy weighted vest",
               "signal": "mentioned",
-              "source_url": "https://www.youtube.com/watch?v=8SlShKV_5g0",
-              "source_title": "5 Best Home Workout Gear Picks - Equipment for Effective (2026)",
+              "source_url": "https://www.active.com/fitness/articles/2026-best-gifts-for-fitness-enthusiasts",
+              "source_title": "15 Best Gifts for Fitness Enthusiasts in 2026… | ACTIVE.com",
               "published_date": "2026-11-24"
-            },
-            {
-              "term": "folding chairs",
-              "evidence": "Outdoor and camping gear sells hard in the U.S.: folding chairs, tents, sleeping bags, coolers",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/p/DgDEvRPCUdr",
-              "source_title": "Outdoor and camping gear in 2026: tents, sleeping bags ... - Instagram"
-            },
-            {
-              "term": "sleeping bags",
-              "evidence": "folding chairs, tents, sleeping bags, coolers, camping tables, backpacks, cook sets",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/p/DgDEvRPCUdr",
-              "source_title": "Outdoor and camping gear in 2026: tents, sleeping bags ... - Instagram"
-            },
-            {
-              "term": "coolers",
-              "evidence": "folding chairs, tents, sleeping bags, coolers, camping tables, backpacks, cook sets",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/p/DgDEvRPCUdr",
-              "source_title": "Outdoor and camping gear in 2026: tents, sleeping bags ... - Instagram"
             }
           ]
         },
@@ -303,25 +299,19 @@
           "id": "pet-supplies",
           "name": "Pet supplies",
           "status": "ok",
-          "sources_seen": 15,
-          "rejected_terms": 0,
-          "rejected_reasons": {},
+          "sources_seen": 13,
+          "rejected_terms": 1,
+          "rejected_reasons": {
+            "term_not_in_evidence": 1
+          },
           "terms": [
             {
-              "term": "pet projector toy",
-              "evidence": "Pet Projector Toy — $29.99–$35.99 with FREE shipping for Black Friday.",
+              "term": "dewormer",
+              "evidence": "Triworm-C Dewormer",
               "signal": "mentioned",
-              "source_url": "https://www.tiktok.com/discover/trending-pet-products",
-              "source_title": "Trending Pet Products | TikTok",
-              "published_date": "2026-11-23"
-            },
-            {
-              "term": "paw projector toy",
-              "evidence": "This paw projector toy casts a moving squirrel on your floor for your dog or cat to chase.",
-              "signal": "mentioned",
-              "source_url": "https://www.tiktok.com/discover/trending-pet-products",
-              "source_title": "Trending Pet Products | TikTok",
-              "published_date": "2026-11-23"
+              "source_url": "https://www.petcaresupplies.com",
+              "source_title": "PetCareSupplies Black Friday & Cyber Week | Flat 35% OFF + Free Shipping",
+              "published_date": "2026-11-24"
             },
             {
               "term": "pet hair remover roller",
@@ -340,34 +330,35 @@
               "published_date": "2026-11-26"
             },
             {
-              "term": "catnip kickers",
-              "evidence": "Fat Cat Toys | Catnip Kickers & Plush Cat Toys | Petmate",
+              "term": "no-pull dog harness and leash set",
+              "evidence": "The no-pull dog harness and leash set, the hands-free dog leash",
               "signal": "mentioned",
-              "source_url": "https://www.petmate.com/collections/fatcat",
-              "source_title": "Fat Cat Toys | Catnip Kickers & Plush Cat Toys | Petmate"
+              "source_url": "https://mainpaw.store/collections/best-sellers",
+              "source_title": "Best Selling Dog & Cat Accessories | Main Paw",
+              "published_date": "2026-11-22"
             },
             {
-              "term": "window hammock",
-              "evidence": "My cats love lounging on this sturdy window hammock.",
+              "term": "hands-free dog leash",
+              "evidence": "the hands-free dog leash, the foldable cat and dog house bed",
               "signal": "mentioned",
-              "source_url": "https://nymag.com/strategist/article/black-friday-pet-deals-cat-dog-gear-2026.html",
-              "source_title": "79 Excellent Black Friday Pet Deals | The Strategist",
-              "published_date": "2026-11-27"
+              "source_url": "https://mainpaw.store/collections/best-sellers",
+              "source_title": "Best Selling Dog & Cat Accessories | Main Paw",
+              "published_date": "2026-11-22"
             },
             {
-              "term": "refillable dog toy",
-              "evidence": "This refillable dog toy is made from 100 percent rubber.",
+              "term": "foldable cat and dog house bed",
+              "evidence": "the foldable cat and dog house bed and the Christmas dog sweater",
               "signal": "mentioned",
-              "source_url": "https://nymag.com/strategist/article/black-friday-pet-deals-cat-dog-gear-2026.html",
-              "source_title": "79 Excellent Black Friday Pet Deals | The Strategist",
-              "published_date": "2026-11-27"
+              "source_url": "https://mainpaw.store/collections/best-sellers",
+              "source_title": "Best Selling Dog & Cat Accessories | Main Paw",
+              "published_date": "2026-11-22"
             },
             {
-              "term": "slow feed bowl",
-              "evidence": "The Dr. Catch Dog Puzzle is a twoin-one feeding toy and slow feed bowl built into a single compact unit",
+              "term": "Christmas dog sweater",
+              "evidence": "the Christmas dog sweater, picked by pet parents for everyday use",
               "signal": "mentioned",
-              "source_url": "https://www.youtube.com/watch?v=Gy4dQMCaw3M",
-              "source_title": "Top 30 Best Dog Products for Busy Pet Parents | Easier Feeding, Grooming & Cleaning",
+              "source_url": "https://mainpaw.store/collections/best-sellers",
+              "source_title": "Best Selling Dog & Cat Accessories | Main Paw",
               "published_date": "2026-11-22"
             }
           ]
@@ -381,31 +372,17 @@
           "id": "elektronik-aksesoris",
           "name": "Elektronik & aksesoris",
           "status": "ok",
-          "sources_seen": 3,
+          "sources_seen": 1,
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [
             {
-              "term": "headphone wireless",
-              "evidence": "Headphone viral✅ #headphonewireless | Ratu Sayang Shop",
-              "signal": "stated_trending",
-              "source_url": "https://www.facebook.com/ratusayangshop/videos/headphone-viral-headphonewireless/1007065471862082",
-              "source_title": "Headphone viral✅ #headphonewireless | Ratu Sayang Shop"
-            },
-            {
               "term": "aksesoris elektronik",
-              "evidence": "Temukan Berbagai Gadget & Aksesoris Elektronik Terbaik dan Berkualitas 🔌📱🎧💻",
+              "evidence": "Temukan Berbagai Gadget & Aksesoris Elektronik Terbaik dan Berkualitas",
               "signal": "mentioned",
               "source_url": "https://www.facebook.com/IndoGO.twn/posts/temukan-berbagai-gadget-aksesoris-elektronik-terbaik-dan-berkualitas-lengkap-den/1442788921402853",
               "source_title": "IndoGo on Facebook: \"Temukan Berbagai Gadget & Aksesoris Elektronik Terbaik dan Berkualitas 🔌📱🎧💻 ✨ Lengkap dengan Harga H…\"",
               "published_date": "2026-11-25"
-            },
-            {
-              "term": "peredam bising",
-              "evidence": "dilengkapi sistem penjepit magnet yang praktis, peredam bising (noise reduction), serta kotak pengisian daya",
-              "signal": "mentioned",
-              "source_url": "https://www.facebook.com/ratusayangshop/videos/headphone-viral-headphonewireless/1007065471862082",
-              "source_title": "Headphone viral✅ #headphonewireless | Ratu Sayang Shop"
             }
           ]
         },
@@ -413,67 +390,10 @@
           "id": "kecantikan",
           "name": "Kecantikan & perawatan diri",
           "status": "ok",
-          "sources_seen": 4,
+          "sources_seen": 1,
           "rejected_terms": 0,
           "rejected_reasons": {},
-          "terms": [
-            {
-              "term": "facial wash",
-              "evidence": "Mulai dari facial wash, serum, moisturizer, sunscreen, cushion, lip product, hingga",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/reel/DgPBXgWytUS",
-              "source_title": "️💙 SPECIAL HUSANI IS HERE, RAINIES! 💙❄️ Weekend ..."
-            },
-            {
-              "term": "serum",
-              "evidence": "Mulai dari facial wash, serum, moisturizer, sunscreen, cushion, lip product, hingga",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/reel/DgPBXgWytUS",
-              "source_title": "️💙 SPECIAL HUSANI IS HERE, RAINIES! 💙❄️ Weekend ..."
-            },
-            {
-              "term": "moisturizer",
-              "evidence": "Mulai dari facial wash, serum, moisturizer, sunscreen, cushion, lip product, hingga",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/reel/DgPBXgWytUS",
-              "source_title": "️💙 SPECIAL HUSANI IS HERE, RAINIES! 💙❄️ Weekend ..."
-            },
-            {
-              "term": "sunscreen",
-              "evidence": "Mulai dari facial wash, serum, moisturizer, sunscreen, cushion, lip product, hingga",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/reel/DgPBXgWytUS",
-              "source_title": "️💙 SPECIAL HUSANI IS HERE, RAINIES! 💙❄️ Weekend ..."
-            },
-            {
-              "term": "cushion",
-              "evidence": "Mulai dari facial wash, serum, moisturizer, sunscreen, cushion, lip product, hingga",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/reel/DgPBXgWytUS",
-              "source_title": "️💙 SPECIAL HUSANI IS HERE, RAINIES! 💙❄️ Weekend ..."
-            },
-            {
-              "term": "lip product",
-              "evidence": "Mulai dari facial wash, serum, moisturizer, sunscreen, cushion, lip product, hingga",
-              "signal": "mentioned",
-              "source_url": "https://www.instagram.com/reel/DgPBXgWytUS",
-              "source_title": "️💙 SPECIAL HUSANI IS HERE, RAINIES! 💙❄️ Weekend ..."
-            },
-            {
-              "term": "produk kecantikan",
-              "evidence": "Mengapa tren produk kecantikan kini tidak lagi hanya soal hasil akhir?",
-              "signal": "stated_trending",
-              "source_url": "https://www.facebook.com/pmpuotskkos.bpom/posts/beauty-without-footprint-cantik-sekarang-lestari-untuk-masa-depan-hai-sahabatbpo/1190425330180993",
-              "source_title": "Cantik Sekarang, Lestari untuk Masa ..."
-            },
-            {
-              "term": "makeup",
-              "evidence": "Transisi makeup Boom Clap adalah tren di mana seorang kreator makeup menunjukkan perubahan drastis",
-              "signal": "stated_trending",
-              "source_url": "https://www.tiktok.com/@hellonicaaaa/video/7711386950241963272",
-              "source_title": "Transisi Makeup Boom Clap Versi Landscape"
-            }
-          ]
+          "terms": []
         },
         {
           "id": "rumah-tangga",
@@ -484,67 +404,50 @@
           "rejected_reasons": {},
           "terms": [
             {
-              "term": "alat rumah tangga",
-              "evidence": "Produk Alat Rumah Tangga Terlaris. 1. ANQI Oil Pot Wadah Saringan Minyak Stainless Steel",
+              "term": "peralatan dapur",
+              "evidence": "Peralatan Dapur Viral: Talenan, Wadah, & Set Panci Anti Lengket.",
               "signal": "stated_trending",
-              "source_url": "https://shopee.co.id/list/Alat/Rumah%20Tangga",
-              "source_title": "Jual Alat Rumah Tangga Terlengkap & Harga Terbaru ...",
-              "published_date": "2026-11-27"
+              "source_url": "https://www.tiktok.com/discover/peralatan-dapur-viral",
+              "source_title": "Peralatan Dapur Viral",
+              "published_date": "2026-11-23"
             },
             {
-              "term": "saringan minyak",
-              "evidence": "ANQI Oil Pot Wadah Saringan Minyak Stainless Steel Gelas Saringan Minyak / Tempat Saringan Minyak",
+              "term": "talenan stainless steel",
+              "evidence": "mulai dari talenan stainless steel anti",
               "signal": "mentioned",
-              "source_url": "https://shopee.co.id/list/Alat/Rumah%20Tangga",
-              "source_title": "Jual Alat Rumah Tangga Terlengkap & Harga Terbaru ...",
-              "published_date": "2026-11-27"
+              "source_url": "https://www.tiktok.com/discover/peralatan-dapur-viral",
+              "source_title": "Peralatan Dapur Viral",
+              "published_date": "2026-11-23"
             },
             {
-              "term": "sapu plafon lipat",
-              "evidence": "Proclean Sapu Plafon Lipat Extendable - Abu-Abu Rp 129.900",
+              "term": "set panci anti lengket",
+              "evidence": "Talenan, Wadah, & Set Panci Anti Lengket",
               "signal": "mentioned",
-              "source_url": "https://www.ruparupa.com/c/rumah-tangga.html",
-              "source_title": "Jual Peralatan Rumah Tangga Lengkap - Harga Promo November 2026",
-              "published_date": "2026-11-22"
+              "source_url": "https://www.tiktok.com/discover/peralatan-dapur-viral",
+              "source_title": "Peralatan Dapur Viral",
+              "published_date": "2026-11-23"
             },
             {
-              "term": "jam dinding LED digital",
-              "evidence": "Forhom Jam Dinding LED Digital - Hitam Rp449.900",
+              "term": "kotak penyimpanan serbaguna",
+              "evidence": "Kotak penyimpanan serbaguna ini memiliki desain minimalis dan elegan",
               "signal": "mentioned",
-              "source_url": "https://www.ruparupa.com/c/rumah-tangga.html",
-              "source_title": "Jual Peralatan Rumah Tangga Lengkap - Harga Promo November 2026",
-              "published_date": "2026-11-22"
+              "source_url": "https://www.facebook.com/groups/1492830577436050/posts/29711034325188964",
+              "source_title": "Mb Sriah on Facebook: \"Desain & Material: Kotak penyimpanan serbaguna ini memiliki desain minimalis dan elegan dengan warna…\"",
+              "published_date": "2026-11-23"
             },
             {
-              "term": "kantong cuci pakaian dalam",
-              "evidence": "Stora Kantong Cuci Pakaian Dalam Set 4 Pcs - Putih Rp64.900",
+              "term": "perlengkapan dapur",
+              "evidence": "Mulai dari perlengkapan dapur, pecah belah, alat kebersihan sampai kebutuhan horeca",
               "signal": "mentioned",
-              "source_url": "https://www.ruparupa.com/c/rumah-tangga.html",
-              "source_title": "Jual Peralatan Rumah Tangga Lengkap - Harga Promo November 2026",
-              "published_date": "2026-11-22"
+              "source_url": "https://www.instagram.com/reel/DgHQtrNPkd2",
+              "source_title": "Produk terlaris bulan ini 😱💥"
             },
             {
-              "term": "sikat botol",
-              "evidence": "Proclean Sikat Botol 35 cm - Putih Rp 29.900",
+              "term": "alat kebersihan",
+              "evidence": "Mulai dari perlengkapan dapur, pecah belah, alat kebersihan sampai kebutuhan horeca",
               "signal": "mentioned",
-              "source_url": "https://www.ruparupa.com/c/rumah-tangga.html",
-              "source_title": "Jual Peralatan Rumah Tangga Lengkap - Harga Promo November 2026",
-              "published_date": "2026-11-22"
-            },
-            {
-              "term": "tempat sampah tutup swing",
-              "evidence": "Tempat Sampah Tutup Swing Plastik 20 Liter - Abu-Abu Smoke Rp99.900",
-              "signal": "mentioned",
-              "source_url": "https://www.ruparupa.com/c/rumah-tangga.html",
-              "source_title": "Jual Peralatan Rumah Tangga Lengkap - Harga Promo November 2026",
-              "published_date": "2026-11-22"
-            },
-            {
-              "term": "alat dapur viral",
-              "evidence": "Salah satu produk yang sedang menjadi perbincangan adalah alat dapur viral dari Haikal Aluminium.",
-              "signal": "stated_trending",
-              "source_url": "https://www.tiktok.com/@haikal.kaca.alumunium/video/7710858375248088340",
-              "source_title": "Alat Dapur Viral Haikal Aluminium: Toko Baru di Sddn!"
+              "source_url": "https://www.instagram.com/reel/DgHQtrNPkd2",
+              "source_title": "Produk terlaris bulan ini 😱💥"
             }
           ]
         },
@@ -552,44 +455,57 @@
           "id": "fashion",
           "name": "Fashion",
           "status": "ok",
-          "sources_seen": 3,
+          "sources_seen": 2,
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [
             {
               "term": "jas double-breasted",
-              "evidence": "Mulai dari jas double-breasted, kemeja garis-garis, sampai",
+              "evidence": "Mulai dari jas double-breasted, kemeja garis-garis, sampai rok asimetris yang bisa banget di-mix and match buat outfit sehari-hari.",
               "signal": "mentioned",
               "source_url": "https://www.instagram.com/reel/DgRnUzYBU1F",
-              "source_title": "Outfit ngantor zaman dulu ternyata masih sekeren itu buat ..."
+              "source_title": "LIQUE ID ™️ on Instagram: \"Outfit ngantor zaman dulu ternyata masih sekeren itu buat dipake sekarang! 👀 @id_executive lagi ngaj…\"",
+              "published_date": "2026-11-28"
             },
             {
               "term": "kemeja garis-garis",
-              "evidence": "Mulai dari jas double-breasted, kemeja garis-garis, sampai",
+              "evidence": "Mulai dari jas double-breasted, kemeja garis-garis, sampai rok asimetris yang bisa banget di-mix and match buat outfit sehari-hari.",
               "signal": "mentioned",
               "source_url": "https://www.instagram.com/reel/DgRnUzYBU1F",
-              "source_title": "Outfit ngantor zaman dulu ternyata masih sekeren itu buat ..."
+              "source_title": "LIQUE ID ™️ on Instagram: \"Outfit ngantor zaman dulu ternyata masih sekeren itu buat dipake sekarang! 👀 @id_executive lagi ngaj…\"",
+              "published_date": "2026-11-28"
             },
             {
-              "term": "kerudung",
-              "evidence": "Memang pada masa itu sedang trend gaya kasual yang memadukan kerudung dengan T-shirt fit body dan celana denim.",
+              "term": "rok asimetris",
+              "evidence": "Mulai dari jas double-breasted, kemeja garis-garis, sampai rok asimetris yang bisa banget di-mix and match buat outfit sehari-hari.",
               "signal": "mentioned",
-              "source_url": "https://www.facebook.com/verinelek/posts/sebenarnya-baju-muslim-buatan-indonesia-jadi-bisa-buat-hijab-dan-sangat-simpel-t/2702672190151111",
-              "source_title": "sebenarnya baju muslim buatan indonesia jadi bisa buat ..."
+              "source_url": "https://www.instagram.com/reel/DgRnUzYBU1F",
+              "source_title": "LIQUE ID ™️ on Instagram: \"Outfit ngantor zaman dulu ternyata masih sekeren itu buat dipake sekarang! 👀 @id_executive lagi ngaj…\"",
+              "published_date": "2026-11-28"
             },
             {
-              "term": "T-shirt fit body",
-              "evidence": "Memang pada masa itu sedang trend gaya kasual yang memadukan kerudung dengan T-shirt fit body dan celana denim.",
+              "term": "baju muslim",
+              "evidence": "sebenarnya baju muslim buatan indonesia jadi bisa buat hijab dan sangat simpel tinggal pakai",
               "signal": "mentioned",
               "source_url": "https://www.facebook.com/verinelek/posts/sebenarnya-baju-muslim-buatan-indonesia-jadi-bisa-buat-hijab-dan-sangat-simpel-t/2702672190151111",
-              "source_title": "sebenarnya baju muslim buatan indonesia jadi bisa buat ..."
+              "source_title": "Verin Elek on Facebook: \"sebenarnya baju muslim buatan indonesia jadi bisa buat hijab dan sangat simpel tinggal pakai #saree …\"",
+              "published_date": "2026-11-26"
             },
             {
-              "term": "celana denim",
-              "evidence": "Memang pada masa itu sedang trend gaya kasual yang memadukan kerudung dengan T-shirt fit body dan celana denim.",
+              "term": "hijab",
+              "evidence": "sebenarnya baju muslim buatan indonesia jadi bisa buat hijab dan sangat simpel tinggal pakai",
               "signal": "mentioned",
               "source_url": "https://www.facebook.com/verinelek/posts/sebenarnya-baju-muslim-buatan-indonesia-jadi-bisa-buat-hijab-dan-sangat-simpel-t/2702672190151111",
-              "source_title": "sebenarnya baju muslim buatan indonesia jadi bisa buat ..."
+              "source_title": "Verin Elek on Facebook: \"sebenarnya baju muslim buatan indonesia jadi bisa buat hijab dan sangat simpel tinggal pakai #saree …\"",
+              "published_date": "2026-11-26"
+            },
+            {
+              "term": "saree",
+              "evidence": "sebenarnya baju muslim buatan indonesia jadi bisa buat hijab dan sangat simpel tinggal pakai  #saree  #sareeindia #lovesaree #dress #fbpro",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/verinelek/posts/sebenarnya-baju-muslim-buatan-indonesia-jadi-bisa-buat-hijab-dan-sangat-simpel-t/2702672190151111",
+              "source_title": "Verin Elek on Facebook: \"sebenarnya baju muslim buatan indonesia jadi bisa buat hijab dan sangat simpel tinggal pakai #saree …\"",
+              "published_date": "2026-11-26"
             }
           ]
         }
