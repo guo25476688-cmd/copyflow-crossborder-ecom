@@ -1,0 +1,537 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T09:49:06.840Z",
+  "label": "趋势词快照",
+  "note": "仅表示这些词在近期公开网页的搜索结果中出现过，不代表搜索量、销量或增长趋势；使用前请自行判断。",
+  "provider": {
+    "search": "tavily",
+    "model": "deepseek-flash"
+  },
+  "searches": 27,
+  "markets": [
+    {
+      "market": "en-US",
+      "categories": [
+        {
+          "id": "consumer-electronics",
+          "name": "Consumer electronics & accessories",
+          "status": "ok",
+          "sources_seen": 9,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "USB-C hub",
+              "evidence": "which include two USB-C hubs: the OntheGo 5-in-1 Multiport Adapter ($45) and the USB-C Snap Hub ($45)",
+              "signal": "mentioned",
+              "source_url": "https://www.gearpatrol.com/audio/best-tech-audio-hi-fi-releases-2026-november-week-4",
+              "source_title": "The Best New Gadgets and Hi-Fi Releases of 2026 (Updated)",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "wireless mouse",
+              "evidence": "And there’s Satechi’s Slim EX wireless mouse ($30).",
+              "signal": "mentioned",
+              "source_url": "https://www.gearpatrol.com/audio/best-tech-audio-hi-fi-releases-2026-november-week-4",
+              "source_title": "The Best New Gadgets and Hi-Fi Releases of 2026 (Updated)",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "Bluetooth tracker",
+              "evidence": "It’s a small Bluetooth tracker that works with Android’s Fin",
+              "signal": "mentioned",
+              "source_url": "https://www.gearpatrol.com/audio/best-tech-audio-hi-fi-releases-2026-november-week-4",
+              "source_title": "The Best New Gadgets and Hi-Fi Releases of 2026 (Updated)",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "phone case",
+              "evidence": "Traditional phone cases typically have fixed functions upon purchase",
+              "signal": "mentioned",
+              "source_url": "https://aulumu.com/blogs/news/phone-case-trends-2027",
+              "source_title": "Phone Case Trends 2027: Materials, Protection & Design",
+              "published_date": "2026-11-29"
+            },
+            {
+              "term": "earbuds",
+              "evidence": "These QuietComfort earbuds are just $129 right now at Best Buy",
+              "signal": "mentioned",
+              "source_url": "https://www.cnet.com/news-live/cnet-readers-top-picks-black-friday",
+              "source_title": "Counting Down CNET Readers' 100 Most-Clicked Black Friday Picks",
+              "published_date": "2026-11-26"
+            },
+            {
+              "term": "E Ink reader",
+              "evidence": "The Xteink X4 Pro is a tiny E Ink reader that weighs 72g and clips magnetically to your phone.",
+              "signal": "mentioned",
+              "source_url": "https://thegadgetflow.com/blog/coolest-gadgets",
+              "source_title": "Coolest Gadgets 2026: The innovations that made me pause",
+              "published_date": "2026-11-24"
+            },
+            {
+              "term": "indoor camera",
+              "evidence": "the launch of the Tapo C825, a 2K indoor camera with one-tap, hands-free video calling",
+              "signal": "mentioned",
+              "source_url": "https://www.businesswire.com/newsroom/industry/technology/consumer-electronics",
+              "source_title": "Consumer Electronics Breaking News and Press Releases",
+              "published_date": "2026-11-29"
+            },
+            {
+              "term": "smart ring",
+              "evidence": "palm-sized selfie drones to augmented reality gear and subscription-free smart rings",
+              "signal": "mentioned",
+              "source_url": "https://www.youtube.com/watch?v=nG5tlILRSzY",
+              "source_title": "20 Smart Gadgets You Can Actually Buy Right Now (For 2027)"
+            }
+          ]
+        },
+        {
+          "id": "home-kitchen",
+          "name": "Home & kitchen",
+          "status": "ok",
+          "sources_seen": 10,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "kitchen shears",
+              "evidence": "## 26. A set of kitchen shears for 65% off that'll handle SO many quick (and now-safe) tasks in the kitchen",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/elizabethlilly/kitchen-essentials-cyber-week-deals",
+              "source_title": "28 Kitchen Essentials On Sale Cyber Week",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "ceramic casserole dish",
+              "evidence": "## 1. A Great Jones ceramic casserole dish for 66% off with some retro-leaning flair",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/elizabethlilly/kitchen-essentials-cyber-week-deals",
+              "source_title": "28 Kitchen Essentials On Sale Cyber Week",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "nugget ice maker",
+              "evidence": "Shop a new rug for 73% off, $100 off a nugget ice maker, a festive $15 Yankee Candle and so much more.",
+              "signal": "mentioned",
+              "source_url": "https://www.foxnews.com/deals/cyber-monday-home-kitchen-deals",
+              "source_title": "Cyber Monday home and kitchen deals: Up to 84% off Ninja, Bissell, Eddie Bauer and more | Fox News",
+              "published_date": "2026-11-29"
+            },
+            {
+              "term": "smart meat thermometer",
+              "evidence": "ChefiQ smart meat thermometer: $90 (50% off)",
+              "signal": "mentioned",
+              "source_url": "https://www.foxnews.com/deals/cyber-monday-home-kitchen-deals",
+              "source_title": "Cyber Monday home and kitchen deals: Up to 84% off Ninja, Bissell, Eddie Bauer and more | Fox News",
+              "published_date": "2026-11-29"
+            },
+            {
+              "term": "silicone oven mitts",
+              "evidence": "KitchenAid silicone oven mitts: $12 (67% off)",
+              "signal": "mentioned",
+              "source_url": "https://www.foxnews.com/deals/cyber-monday-home-kitchen-deals",
+              "source_title": "Cyber Monday home and kitchen deals: Up to 84% off Ninja, Bissell, Eddie Bauer and more | Fox News",
+              "published_date": "2026-11-29"
+            },
+            {
+              "term": "knife set",
+              "evidence": "Carote 14-piece knife set: $43 (46% off)",
+              "signal": "mentioned",
+              "source_url": "https://www.foxnews.com/deals/cyber-monday-home-kitchen-deals",
+              "source_title": "Cyber Monday home and kitchen deals: Up to 84% off Ninja, Bissell, Eddie Bauer and more | Fox News",
+              "published_date": "2026-11-29"
+            },
+            {
+              "term": "automatic pot stirrer",
+              "evidence": "## StirMate Automatic Pot Stirrer — $89.99",
+              "signal": "mentioned",
+              "source_url": "https://techcrunch.com/2026/11/26/6-kitchen-gadgets-that-make-adulting-feel-easier",
+              "source_title": "6 kitchen gadgets that make adulting feel easier | TechCrunch",
+              "published_date": "2026-11-26"
+            },
+            {
+              "term": "avocado tool",
+              "evidence": "## 11. An avocado tool that makes it easy to use every last bit of the pricey green fruit.",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/samanthaleffler/kitchen-products-reviewers-swear-by",
+              "source_title": "30 Kitchen Products Reviewers Say They \"Swear By\"",
+              "published_date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "id": "beauty-personal-care",
+          "name": "Beauty & personal care",
+          "status": "ok",
+          "sources_seen": 15,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "exfoliating solution",
+              "evidence": "A viral exfoliating solution from The Ordinary.",
+              "signal": "stated_trending",
+              "source_url": "https://www.buzzfeed.com/annefelicitas/game-changing-products-sephora-beauty-routine-an",
+              "source_title": "27 Game-Changing Products From Sephora Your Beauty Routine Is Totally Missing Out On",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "tinted serum",
+              "evidence": "A Glow Recipe tinted serum for achieving a beautiful, I-just-vacationed-in-Greece glow.",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/annefelicitas/game-changing-products-sephora-beauty-routine-an",
+              "source_title": "27 Game-Changing Products From Sephora Your Beauty Routine Is Totally Missing Out On",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "anti-aging face moisturizer",
+              "evidence": "L’Oréal Paris Revitalift Triple Power Anti-Aging Face Moisturizer.",
+              "signal": "mentioned",
+              "source_url": "https://www.goodhousekeeping.com/what-to-buy/sales-shopping-news/a74557160/kelly-ripa-loreal-moisturizer-cyber-monday-sale",
+              "source_title": "The \"Magic\" Face Cream Kelly Ripa Uses for \"Glowing\" Skin Is $24 for Cyber Monday",
+              "published_date": "2026-11-29"
+            },
+            {
+              "term": "neck cream",
+              "evidence": "StriVectin’s TL Advanced Tightening Neck Cream has been a fan favorite since its 2014 launch",
+              "signal": "mentioned",
+              "source_url": "https://www.newbeauty.com/view/best-beauty-products-at-costco",
+              "source_title": "25 Best Beauty Products at Costco Right Now (2026)",
+              "published_date": "2026-11-25"
+            },
+            {
+              "term": "waterproof liquid eye liner",
+              "evidence": "Stila Cosmetics Stay All Day Waterproof Liquid Eye Liner",
+              "signal": "mentioned",
+              "source_url": "https://www.newbeauty.com/view/best-beauty-products-at-costco",
+              "source_title": "25 Best Beauty Products at Costco Right Now (2026)",
+              "published_date": "2026-11-25"
+            },
+            {
+              "term": "lip oil",
+              "evidence": "E.l.f.'s limited-edition SHIMMER Glow Reviver Lip Oil Sticks",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/emmalord9/newer-beauty-products-loyalty",
+              "source_title": "33 Newer Beauty Products That Will Test Your Loyalty",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "scalp renewal brush",
+              "evidence": "Kitsch's Scalp Renewal Brush instantly earns its spot as a shower must-have",
+              "signal": "stated_trending",
+              "source_url": "https://www.buzzfeed.com/emmalord9/newer-beauty-products-loyalty",
+              "source_title": "33 Newer Beauty Products That Will Test Your Loyalty",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "body scrub",
+              "evidence": "Dove Serum + Radiance Body Scrub with 30% Glycerin‑Oil Serum & Golden Jojoba",
+              "signal": "mentioned",
+              "source_url": "https://shopping.yahoo.com/beauty/articles/15-beauty-products-editors-loved-180625677.html",
+              "source_title": "The 15 Beauty Products Our Editors Loved in November",
+              "published_date": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "id": "fitness-outdoor",
+          "name": "Fitness & outdoor",
+          "status": "ok",
+          "sources_seen": 17,
+          "rejected_terms": 1,
+          "rejected_reasons": {
+            "term_not_in_evidence": 1
+          },
+          "terms": [
+            {
+              "term": "leggings",
+              "evidence": "A weekly roundup of gym outfits. Leggings, wide-leg pants, and joggers are all valid options.",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/discover/what-gym-clothes-are-best-for-workout",
+              "source_title": "What Gym Clothes Are Best for Workout | TikTok"
+            },
+            {
+              "term": "sports bras",
+              "evidence": "from strongers iconic leggings and sports bras to tops, matching sets, workout jackets, and loungewear",
+              "signal": "mentioned",
+              "source_url": "https://www.strongerlabel.com/eu/black-week?page=3",
+              "source_title": "Black Friday & Week 2026 | Gym and workout clothes from STRONGER"
+            },
+            {
+              "term": "adjustable dumbbells",
+              "evidence": "We Found the 5 Best Adjustable Dumbbells",
+              "signal": "mentioned",
+              "source_url": "https://www.menshealth.com/fitness/a74545032/black-friday-fitness-editor-picks-2026",
+              "source_title": "A Fitness Editor’s Favorite Black Friday Deals on Training Gear",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "massage guns",
+              "evidence": "Explore handheld massage guns or massage chairs to help relax impacted muscles and improve its mobility.",
+              "signal": "mentioned",
+              "source_url": "https://www.argos.co.uk/features/gym-equipment",
+              "source_title": "Top Home Gym Equipment for Every Workout | Argos",
+              "published_date": "2026-11-25"
+            },
+            {
+              "term": "walking shoes",
+              "evidence": "Get Yourself a Pair of Walking Shoes",
+              "signal": "mentioned",
+              "source_url": "https://www.menshealth.com/fitness/a74545032/black-friday-fitness-editor-picks-2026",
+              "source_title": "A Fitness Editor’s Favorite Black Friday Deals on Training Gear",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "vibration plates",
+              "evidence": "Vibration Plates to Amplify Your Recovery",
+              "signal": "mentioned",
+              "source_url": "https://www.menshealth.com/fitness/a74545032/black-friday-fitness-editor-picks-2026",
+              "source_title": "A Fitness Editor’s Favorite Black Friday Deals on Training Gear",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "foldable chairs",
+              "evidence": "Premium Outdoor foldable chairs",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/tripnut.co.ke/videos/premium-outdoor-foldable-chairsprice-ksh-6000%EF%B8%8F-ideal-for-family-camping-picnics-/1132268856192021",
+              "source_title": "Tripnut Outdoor and Camping Gear on Facebook: \"Premium Outdoor foldable chairs Price: Ksh. 6,000 🏕️ Ideal for: ✅ Family camping ✅ Picnics ✅ Outdoor…\"",
+              "published_date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "id": "pet-supplies",
+          "name": "Pet supplies",
+          "status": "ok",
+          "sources_seen": 12,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "pet hair remover roller",
+              "evidence": "20% off a fast-acting ChomChom pet hair remover roller on Amazon that is deeply beloved by pet owners",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/melanie_aman/cyber-week-deals-for-dog-owners",
+              "source_title": "Top Cyber Week Deals For Dog Owners 2026",
+              "published_date": "2026-11-26"
+            },
+            {
+              "term": "portable carpet cleaner",
+              "evidence": "20% off a compact Bissell's new Little Green Mini portable carpet cleaner on Amazon",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/melanie_aman/cyber-week-deals-for-dog-owners",
+              "source_title": "Top Cyber Week Deals For Dog Owners 2026",
+              "published_date": "2026-11-26"
+            },
+            {
+              "term": "dental chews",
+              "evidence": "pet health products like salmon oil and dental chews,",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/BestDayEverDogBoutique/videos/2581538658992149",
+              "source_title": "Best Day Ever Dog Boutique on Reels - Facebook"
+            },
+            {
+              "term": "salmon oil",
+              "evidence": "pet health products like salmon oil and dental chews,",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/BestDayEverDogBoutique/videos/2581538658992149",
+              "source_title": "Best Day Ever Dog Boutique on Reels - Facebook"
+            },
+            {
+              "term": "cat bowl",
+              "evidence": "Purrfect Cat Bowl",
+              "signal": "mentioned",
+              "source_url": "https://www.sophieallport.com/collections/pet-accessories",
+              "source_title": "Pet Accessories | Sophie Allport",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "dog beds",
+              "evidence": "Our dog beds and mattresses are sturdy and comfortable w",
+              "signal": "mentioned",
+              "source_url": "https://www.sophieallport.com/collections/pet-accessories",
+              "source_title": "Pet Accessories | Sophie Allport",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "rope lead",
+              "evidence": "Teal Rope Lead",
+              "signal": "mentioned",
+              "source_url": "https://www.sophieallport.com/collections/pet-accessories",
+              "source_title": "Pet Accessories | Sophie Allport",
+              "published_date": "2026-11-27"
+            },
+            {
+              "term": "grain-free foods",
+              "evidence": "We carry a wide variety of unique dog and cat supplies, including grain-free foods and treats.",
+              "signal": "mentioned",
+              "source_url": "https://fancypawsllc.com",
+              "source_title": "Pet Food Supply Store Elkins WV - Fancy Paws LLC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "market": "id-ID",
+      "categories": [
+        {
+          "id": "elektronik-aksesoris",
+          "name": "Elektronik & aksesoris",
+          "status": "ok",
+          "sources_seen": 2,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "headphone wireless",
+              "evidence": "Headphone viral✅ #headphonewireless",
+              "signal": "stated_trending",
+              "source_url": "https://www.facebook.com/ratusayangshop/videos/headphone-viral-headphonewireless/1007065471862082",
+              "source_title": "Ratu Sayang Shop on Facebook: \"Headphone viral✅ #headphonewireless\"",
+              "published_date": "2026-11-25"
+            },
+            {
+              "term": "aksesoris elektronik",
+              "evidence": "Temukan Berbagai Gadget & Aksesoris Elektronik Terbaik dan Berkualitas 🔌📱🎧💻",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/IndoGO.twn/posts/temukan-berbagai-gadget-aksesoris-elektronik-terbaik-dan-berkualitas-lengkap-den/1442788921402853",
+              "source_title": "IndoGo on Facebook: \"Temukan Berbagai Gadget & Aksesoris Elektronik Terbaik dan Berkualitas 🔌📱🎧💻 ✨ Lengkap dengan Harga H…\"",
+              "published_date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "id": "kecantikan",
+          "name": "Kecantikan & perawatan diri",
+          "status": "ok",
+          "sources_seen": 6,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "produk kosmetik",
+              "evidence": "Senarai produk kosmetik yang natural & organik",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/nzbeautyshop98/posts/tengah-cari-barang-kosmetik-bodycare-skincare-dan-lain2-hok-viral-kt-tiktok-loni/1659409216198869",
+              "source_title": "Produk kosmetik dan skincare viral TikTok harga murah di ..."
+            },
+            {
+              "term": "skincare viral",
+              "evidence": "✨ Skincare viral ✨ Haircare favorit orang Korea",
+              "signal": "stated_trending",
+              "source_url": "https://www.instagram.com/reel/DgT8FcUyThZ",
+              "source_title": "Jalan-jalan ke Myeongdong, Seoul, rasanya tak lengkap ..."
+            },
+            {
+              "term": "haircare",
+              "evidence": "✨ Haircare favorit orang Korea",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgT8FcUyThZ",
+              "source_title": "Jalan-jalan ke Myeongdong, Seoul, rasanya tak lengkap ..."
+            },
+            {
+              "term": "vitamin & suplemen",
+              "evidence": "✨ Vitamin & suplemen ✨ Makeup lucu yang susah",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgT8FcUyThZ",
+              "source_title": "Jalan-jalan ke Myeongdong, Seoul, rasanya tak lengkap ..."
+            },
+            {
+              "term": "makeup",
+              "evidence": "✨ Makeup lucu yang susah",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgT8FcUyThZ",
+              "source_title": "Jalan-jalan ke Myeongdong, Seoul, rasanya tak lengkap ..."
+            },
+            {
+              "term": "masker rambut",
+              "evidence": "Perawatan rambut: sampo, kondisioner, masker rambut, dan produk styling.",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@intandihutri/video/7713519701049085191",
+              "source_title": "Investasi Terbaik Untuk Kulit Berjerawat & Rambut Rontok. ..."
+            },
+            {
+              "term": "sampo",
+              "evidence": "Perawatan rambut: sampo, kondisioner, masker rambut, dan produk styling.",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@intandihutri/video/7713519701049085191",
+              "source_title": "Investasi Terbaik Untuk Kulit Berjerawat & Rambut Rontok. ..."
+            },
+            {
+              "term": "lipstik",
+              "evidence": "Kosmetik lengkap: foundation, bedak, blush, eyeshadow, lipstik, dan alat rias.",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@intandihutri/video/7713519701049085191",
+              "source_title": "Investasi Terbaik Untuk Kulit Berjerawat & Rambut Rontok. ..."
+            }
+          ]
+        },
+        {
+          "id": "rumah-tangga",
+          "name": "Rumah tangga",
+          "status": "ok",
+          "sources_seen": 1,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": []
+        },
+        {
+          "id": "fashion",
+          "name": "Fashion",
+          "status": "ok",
+          "sources_seen": 5,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "jas double-breasted",
+              "evidence": "Mulai dari jas double-breasted, kemeja garis-garis, sampai rok asimetris",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgRnUzYBU1F",
+              "source_title": "LIQUE ID ™️ on Instagram: \"Outfit ngantor zaman dulu ternyata masih sekeren itu buat dipake sekarang! 👀 @id_executive lagi ngaj…\"",
+              "published_date": "2026-11-28"
+            },
+            {
+              "term": "kemeja garis-garis",
+              "evidence": "Mulai dari jas double-breasted, kemeja garis-garis, sampai rok asimetris",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgRnUzYBU1F",
+              "source_title": "LIQUE ID ™️ on Instagram: \"Outfit ngantor zaman dulu ternyata masih sekeren itu buat dipake sekarang! 👀 @id_executive lagi ngaj…\"",
+              "published_date": "2026-11-28"
+            },
+            {
+              "term": "rok asimetris",
+              "evidence": "sampai rok asimetris yang bisa banget di-mix and match buat outfit sehari-hari",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgRnUzYBU1F",
+              "source_title": "LIQUE ID ™️ on Instagram: \"Outfit ngantor zaman dulu ternyata masih sekeren itu buat dipake sekarang! 👀 @id_executive lagi ngaj…\"",
+              "published_date": "2026-11-28"
+            },
+            {
+              "term": "kebaya",
+              "evidence": "Anda bisa mendapatkan stelan janggan atau kebaya dengan kain batik pilihan",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@youmilier/video/7711555784638942471",
+              "source_title": "Baju cantik, material pun best! Bila dah jumpa yang kena ..."
+            },
+            {
+              "term": "kain batik",
+              "evidence": "kebaya dengan kain batik pilihan yang dijahit sesuai dengan ukuran tubuh Anda",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@youmilier/video/7711555784638942471",
+              "source_title": "Baju cantik, material pun best! Bila dah jumpa yang kena ..."
+            },
+            {
+              "term": "hijab",
+              "evidence": "Video ini menampilkan salah satu inspirasi hijab yang sedang populer di kalangan muslimah",
+              "signal": "stated_trending",
+              "source_url": "https://www.tiktok.com/@.mzazi.msupuu/video/7712001349872864532",
+              "source_title": "Inspirasi Gaya Hijab Muslimah Kekinian dari Bungo Tiktokers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
