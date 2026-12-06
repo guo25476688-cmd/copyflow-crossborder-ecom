@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:49:58.095Z",
+  "label": "趋势词快照",
+  "note": "仅表示这些词在近期公开网页的搜索结果中出现过，不代表搜索量、销量或增长趋势；使用前请自行判断。",
+  "provider": {
+    "search": "tavily",
+    "model": "deepseek-flash"
+  },
+  "searches": 27,
+  "markets": [
+    {
+      "market": "en-US",
+      "categories": [
+        {
+          "id": "consumer-electronics",
+          "name": "Consumer electronics & accessories",
+          "status": "ok",
+          "sources_seen": 14,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "wireless earbuds",
+              "evidence": "## Best wireless earbuds of 2026",
+              "signal": "mentioned",
+              "source_url": "https://www.cnet.com/tech/mobile/best-wireless-earbuds",
+              "source_title": "Best Wireless Earbuds of 2026 for iPhone and Android - CNET",
+              "published_date": "2026-12-03"
+            },
+            {
+              "term": "TWS Bluetooth Earbuds",
+              "evidence": "### TWS Bluetooth Earbuds Waterproof Bluetooth 5.1 Headset Noise Cancelling Wireless",
+              "signal": "mentioned",
+              "source_url": "https://www.ebay.com/b/Tws-Earbud-In-Ear-Cell-Phone-Headsets/80077/bn_7115844822",
+              "source_title": "25+ Tws Earbud (In Ear) Cell Phone Headsets for sale | Updated Dec 2026",
+              "published_date": "2026-12-03"
+            },
+            {
+              "term": "compact digital cameras",
+              "evidence": "Compact digital cameras have been enjoying a comeback, particularly among Gen Z",
+              "signal": "mentioned",
+              "source_url": "https://www.thewayo.com/blog/hit-promotional-products-2026",
+              "source_title": "9 hit promotional products of 2026 (and why they took off)",
+              "published_date": "2026-11-30"
+            },
+            {
+              "term": "AI-powered gadgets",
+              "evidence": "as they snapped up popular toys and AI-powered gadgets and stocked up on essentials",
+              "signal": "stated_trending",
+              "source_url": "https://www.louisvillenews.net/news/279471505/toys-ai-gadgets-drive-record-black-friday-online-spend-in-us",
+              "source_title": "Toys, AI gadgets drive record Black Friday online spend in US",
+              "published_date": "2026-12-01"
+            },
+            {
+              "term": "AI wearables",
+              "evidence": "This year, highly requested items include AI wearables like OpenAI’s Dot",
+              "signal": "mentioned",
+              "source_url": "https://www.nye.k12.nv.us/article/3633247",
+              "source_title": "NCSD & Technology Wishlists... Helpful Information | Nye County School District",
+              "published_date": "2026-12-01"
+            },
+            {
+              "term": "smart glasses",
+              "evidence": "Meta's smart glasses, and their new Muse Charm pendant",
+              "signal": "mentioned",
+              "source_url": "https://www.nye.k12.nv.us/article/3633247",
+              "source_title": "NCSD & Technology Wishlists... Helpful Information | Nye County School District",
+              "published_date": "2026-12-01"
+            },
+            {
+              "term": "Bluetooth tracker",
+              "evidence": "It’s a small Bluetooth tracker that works with Android’s Fin",
+              "signal": "mentioned",
+              "source_url": "https://www.gearpatrol.com/audio/best-tech-audio-hi-fi-releases-2026-december-week-1",
+              "source_title": "The Best New Gadgets and Hi-Fi Releases of 2026 (Updated)",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "wireless mouse",
+              "evidence": "And there’s Satechi’s Slim EX wireless mouse ($30).",
+              "signal": "mentioned",
+              "source_url": "https://www.gearpatrol.com/audio/best-tech-audio-hi-fi-releases-2026-december-week-1",
+              "source_title": "The Best New Gadgets and Hi-Fi Releases of 2026 (Updated)",
+              "published_date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "id": "home-kitchen",
+          "name": "Home & kitchen",
+          "status": "ok",
+          "sources_seen": 18,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "nugget ice maker",
+              "evidence": "$100 off a nugget ice maker, a festive $15 Yankee Candle and so much more.",
+              "signal": "mentioned",
+              "source_url": "https://www.foxnews.com/deals/cyber-monday-home-kitchen-deals",
+              "source_title": "Cyber Monday home and kitchen deals: Up to 84% off Ninja, Bissell, Eddie Bauer and more | Fox News",
+              "published_date": "2026-11-29"
+            },
+            {
+              "term": "hand blender",
+              "evidence": "One of Braun’s best-selling products at Walmart is the MultiQuick 5 Smart-Speed Hand Blender.",
+              "signal": "stated_trending",
+              "source_url": "https://www.thekitchn.com/braun-multiquick-5-smart-speed-hand-blender-23856834",
+              "source_title": "This Best-Selling Kitchen Gadget Is Nearly 30% Off at Walmart | The Kitchn",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "air fryer",
+              "evidence": "Glass Air Fryer CASABREWS 3700MAX Espresso Machine",
+              "signal": "mentioned",
+              "source_url": "https://thegadgetflow.com/collections/kitchen-gadgets",
+              "source_title": "Kitchen Gadgets — Gadget Flow",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "espresso machine",
+              "evidence": "Flair 2GO Portable Lever Espresso Machine",
+              "signal": "mentioned",
+              "source_url": "https://thegadgetflow.com/collections/kitchen-gadgets",
+              "source_title": "Kitchen Gadgets — Gadget Flow",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "chef's knife",
+              "evidence": "Start with a kitchen essential: a chef's knife!",
+              "signal": "mentioned",
+              "source_url": "https://shopping.yahoo.com/home-garden/kitchen/articles/consumer-reports-kitchen-products-could-185414082.html",
+              "source_title": "Consumer Reports: Kitchen products could be the chef's kiss this ..."
+            },
+            {
+              "term": "can opener",
+              "evidence": "OXO can opener is a piece of junk",
+              "signal": "mentioned",
+              "source_url": "https://www.reddit.com/r/Cooking/comments/1y8wob5/gadget_gift_for_about_25",
+              "source_title": "Gadget gift for about $25? : r/Cooking"
+            },
+            {
+              "term": "storage bins",
+              "evidence": "These clear storage bins are exactly what I needed to keep my space neat and organized.",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/colingorenstein/if-you-cant-cook-in-chaos-here-are-27-things-to-help",
+              "source_title": "27 Genius Kitchen Organization Products You Need",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "over the door organizer",
+              "evidence": "Coming in at number four is the HOMLUX Theory over the door organizer.",
+              "signal": "mentioned",
+              "source_url": "https://www.youtube.com/watch?v=_DTPJjYUQas",
+              "source_title": "5 Best Home Organization Products Under $30 (2026)",
+              "published_date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "beauty-personal-care",
+          "name": "Beauty & personal care",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "eye cream",
+              "evidence": "PRODUCT OF THE MONTH: 25% off all Eye Creams + FREE Alumier HydraRescue Eye Pads with any eye cream purchase",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgdHojJJqBU",
+              "source_title": "WORTHY Skin & Beauty Bar on Instagram: \"She hates me 💀 PRODUCT OF THE MONTH: 25% off all Eye Creams + FREE Alumier HydraRescue Eye Pads with…\"",
+              "published_date": "2026-12-02"
+            },
+            {
+              "term": "retinol eye gel",
+              "evidence": "🤍 Retinol Eye Gel",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgdHojJJqBU",
+              "source_title": "WORTHY Skin & Beauty Bar on Instagram: \"She hates me 💀 PRODUCT OF THE MONTH: 25% off all Eye Creams + FREE Alumier HydraRescue Eye Pads with…\"",
+              "published_date": "2026-12-02"
+            },
+            {
+              "term": "peptide lip balm",
+              "evidence": "Eadem Le Chouchou Exfoliating + Softening Peptide Lip Balm to give your kisser the moisture it deserves",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/samanthawieder/beauty-products-from-sephora-understood-the-assignment?origin=web-hf",
+              "source_title": "27 Best Sephora Beauty Products Worth Buying",
+              "published_date": "2026-12-02"
+            },
+            {
+              "term": "salicylic acid body wash",
+              "evidence": "A CeraVe salicylic acid body wash.",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/melanie_aman/somewhat-mundane-beauty-personal-care-items-december-an?origin=web-hf",
+              "source_title": "27 Somewhat Mundane Beauty And Personal Care Products You ..."
+            },
+            {
+              "term": "body butter",
+              "evidence": "The seven-product Daily Glow range includes a body wash, scrub, serum, lotion, body butter, body oil, and body splash.",
+              "signal": "mentioned",
+              "source_url": "https://www.americansalon.com/skincare/mielle-goes-beyond-hair-body-care-line-melanated-skin",
+              "source_title": "Mielle Goes Beyond Hair With a Body-Care Line for Melanated Skin | American Salon",
+              "published_date": "2026-12-01"
+            },
+            {
+              "term": "hair dryer",
+              "evidence": "Best Travel Hair Dryer: Dyson Supersonic Travel Hair Dryer",
+              "signal": "mentioned",
+              "source_url": "https://www.harpersbazaar.com/beauty/hair/a74521680/best-haircare-gifts",
+              "source_title": "The 18 Best Haircare Gifts for Beauty Lovers in 2026",
+              "published_date": "2026-12-02"
+            },
+            {
+              "term": "curling iron",
+              "evidence": "Discover curling irons, straighteners, and hairdryers that transform your locks with ease and precision.",
+              "signal": "mentioned",
+              "source_url": "https://www.qvc.com/c/beauty/beauty-tools/-/18iuy/c.html",
+              "source_title": "Beauty Tools, Makeup Tools & Accessories - QVC.com"
+            },
+            {
+              "term": "facial cleanser",
+              "evidence": "Visually, it shows a curated flat-lay of products including Body Lotion, Body Wash, Toner, Facial Cleanser, Facial Moisturizer, Cleansing Towels",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/mykitsch/videos/award-winning-self-care-must-haves/1805091077244980",
+              "source_title": "Discover the best-selling self-care essentials that everyone is raving ..."
+            }
+          ]
+        },
+        {
+          "id": "fitness-outdoor",
+          "name": "Fitness & outdoor",
+          "status": "ok",
+          "sources_seen": 9,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "running shorts",
+              "evidence": "A pair of bright high-waisted running shorts with built-in briefs to bring the concept of dopamine dressing to your jogs.",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/racheldunkel/activewear-pieces-gem-december-2026-an",
+              "source_title": "27 Activewear Pieces You’ll Actually Want To Wear To The Gym (And Even After Working Out)",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "yoga mat",
+              "evidence": "Upgrade their regular yoga mat with this striking black-and-white version from Prada.",
+              "signal": "mentioned",
+              "source_url": "https://shopping.yahoo.com/gift-ideas/articles/gift-fitness-lover-try-one-183900044.html",
+              "source_title": "Need a Gift for a Fitness Lover? Try One of These 45 Thoughtful Ideas",
+              "published_date": "2026-12-03"
+            },
+            {
+              "term": "foam roller",
+              "evidence": "A mat helps with floor work; a foam roller is optional for self-massage.",
+              "signal": "mentioned",
+              "source_url": "https://www.walkingpad.com/blogs/all/home-gym-equipment-essentials",
+              "source_title": "Home Gym Equipment: Essentials List by Budget & Space – WalkingPad",
+              "published_date": "2026-11-30"
+            },
+            {
+              "term": "resistance bands",
+              "evidence": "Yoga mats, tri-fold mats, blocks, foam rollers, balance pads and resistance bands, plus complete sets ready to unroll.",
+              "signal": "mentioned",
+              "source_url": "https://northerngymequipment.com/collections/yoga-recovery-gifts",
+              "source_title": "Yoga & Recovery Gifts | Mats, Rollers & Sets | Northern – NORTHERN",
+              "published_date": "2026-12-02"
+            },
+            {
+              "term": "adjustable dumbbells",
+              "evidence": "From BowFlex adjustable dumbbells and ETHOS home-gym equipment to WHOOP and Garmin fitness tech and Hyperice recovery tools",
+              "signal": "mentioned",
+              "source_url": "https://www.dickssportinggoods.com/protips/sports-and-activities/exercise-and-fitness/best-fitness-and-wellness-gifts",
+              "source_title": "Best Fitness & Wellness Gifts",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "GPS smartwatch",
+              "evidence": "I previously tested this feature-packed GPS smartwatch, which is designed to track heart rate, VO2 max, sleep, recovery and more.",
+              "signal": "mentioned",
+              "source_url": "https://nypost.com/shopping/cyber-monday-fitness-deals-2026",
+              "source_title": "We found Cyber Monday fitness deals on gear our editors swear by",
+              "published_date": "2026-11-30"
+            },
+            {
+              "term": "vibration plates",
+              "evidence": "### Vibration plates: what they can and can't do",
+              "signal": "mentioned",
+              "source_url": "https://www.walkingpad.com/blogs/all/home-gym-equipment-essentials",
+              "source_title": "Home Gym Equipment: Essentials List by Budget & Space – WalkingPad",
+              "published_date": "2026-11-30"
+            },
+            {
+              "term": "yoga strap",
+              "evidence": "It includes an adjustable yoga strap for easy carrying, plus a removable pouch.",
+              "signal": "mentioned",
+              "source_url": "https://shopping.yahoo.com/gift-ideas/articles/gift-fitness-lover-try-one-183900044.html",
+              "source_title": "Need a Gift for a Fitness Lover? Try One of These 45 Thoughtful Ideas",
+              "published_date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "id": "pet-supplies",
+          "name": "Pet supplies",
+          "status": "ok",
+          "sources_seen": 15,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "interactive cat toy",
+              "evidence": "The ultimate interactive cat toy doesn't exi- 😳🐈‍⬛ Keeps your cat active for hours!",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/discover/trending-pet-products",
+              "source_title": "Trending Pet Products | TikTok",
+              "published_date": "2026-11-30"
+            },
+            {
+              "term": "LED dog collar",
+              "evidence": "LED Dog Collar with Wing Projector: Magical Light Show!",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/discover/trending-pet-products",
+              "source_title": "Trending Pet Products | TikTok",
+              "published_date": "2026-11-30"
+            },
+            {
+              "term": "pet hair remover roller",
+              "evidence": "20% off a fast-acting ChomChom pet hair remover roller on Amazon that is deeply beloved by pet owners",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/melanie_aman/cyber-monday-deals-for-dog-owners",
+              "source_title": "Top Cyber Monday Deals For Dog Owners 2026",
+              "published_date": "2026-11-30"
+            },
+            {
+              "term": "dog dna test kit",
+              "evidence": "dog dna test kit packaging alongside a resting dog",
+              "signal": "mentioned",
+              "source_url": "https://www.countryliving.com/pet-products",
+              "source_title": "Pet Products"
+            },
+            {
+              "term": "air-dried pet food",
+              "evidence": "We’re seeing growing interest in air-dried pet food as consumers look for products that offer a different approach to nutrition and processing.",
+              "signal": "mentioned",
+              "source_url": "https://www.petfoodprocessing.net/articles/21122-women-in-the-pet-industry-meet-sydney-stewart-of-phelps-pet-products",
+              "source_title": "Women in the Pet Industry: Meet Sydney Stewart of Phelps Pet Products | Pet Food Processing"
+            },
+            {
+              "term": "de-shedding brush",
+              "evidence": "This de-shedding brush is perfect for cats and dogs with thick, long fur",
+              "signal": "mentioned",
+              "source_url": "https://www.k9magazine.com/best-seller-dog-products-online",
+              "source_title": "Best-Seller Dog Products Online",
+              "published_date": "2026-11-30"
+            },
+            {
+              "term": "foaming paw cleaner",
+              "evidence": "A foaming paw cleaner for wiping off your pup's paws after rainy walks or muddy play sessions.",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/courtneylynneh/useful-things-for-dog-owners-from-chewy-an",
+              "source_title": "26 Useful Things For Dog Owners From Chewy That Are Worth Every Darn Penny",
+              "published_date": "2026-12-01"
+            },
+            {
+              "term": "dog grooming clippers",
+              "evidence": "These Pawshelf professional dog grooming clippers exceeded my expectations.",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/courtneylynneh/useful-things-for-dog-owners-from-chewy-an",
+              "source_title": "26 Useful Things For Dog Owners From Chewy That Are Worth Every Darn Penny",
+              "published_date": "2026-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "market": "id-ID",
+      "categories": [
+        {
+          "id": "elektronik-aksesoris",
+          "name": "Elektronik & aksesoris",
+          "status": "ok",
+          "sources_seen": 9,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "aksesoris HP",
+              "evidence": "Mulai dari aksesoris HP hingga berbagai kebutuhan gadget, semuanya bisa kamu temukan di sini!",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/p/Dgeoq6kyY9t",
+              "source_title": "The East on Instagram: \"Lagi cari aksesoris gadget atau ingin upgrade perlengkapan digital kamu? 📱✨ Mulai dari aksesoris HP …\"",
+              "published_date": "2026-12-03"
+            },
+            {
+              "term": "accessories handphone",
+              "evidence": "Banyak pilihan accessories handphone dengan harga super hemat.",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgW6xIuR9Lj",
+              "source_title": "AKHIR TAHUN MAKIN HAPPY, BELANJA ACCESSORIES ..."
+            },
+            {
+              "term": "kabel charger",
+              "evidence": "Belum lagi kabel charger, earphone rusak, dan berbagai aksesori elektronik yang entah kenapa masih kita simpan sampai sekarang.",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgcY9aQtRL_",
+              "source_title": "Brand lokal satu ini idenya boleh juga nih! 😭 Siapa yang ..."
+            },
+            {
+              "term": "casing HP",
+              "evidence": "Padahal, casing HP berbahan",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgcY9aQtRL_",
+              "source_title": "Brand lokal satu ini idenya boleh juga nih! 😭 Siapa yang ..."
+            },
+            {
+              "term": "powerbank",
+              "evidence": "⚡ Fast Charging Powerbank 🔌 Extension Plug 🎮 BLACK",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgjSRs1AaBW",
+              "source_title": "⚡ Fast Charging Powerbank 🔌 Extension Plug 🎮 BLACK ..."
+            },
+            {
+              "term": "gantungan HP",
+              "evidence": "➡️HP makin cantik dengan gantungan lucu ini Aksesori kecil, bikin tampilan makin kece Simple, cantik, dan bikin HP makin gemes #GantunganHP #AksesorisHP",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/Kerajinan5MenitLakiLaki/posts/aksesori-hp-kreatif-yang-membuat-ponsel-anda-tampil-beda/1638207005016147",
+              "source_title": "Aksesori HP Kreatif yang Membuat Ponsel Anda Tampil ..."
+            }
+          ]
+        },
+        {
+          "id": "kecantikan",
+          "name": "Kecantikan & perawatan diri",
+          "status": "ok",
+          "sources_seen": 9,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "tinted sunscreen",
+              "evidence": "Wardah memperkenalkan tren penggunaan tinted sunscreen yang menggabungkan perlindungan SPF 50 dengan",
+              "signal": "stated_trending",
+              "source_url": "https://www.facebook.com/goodlifebca/videos/biar-tetep-bisa-jaga-penampilan-setiap-hari-jangan-lupa-restock-produk-beauty-ad/1136779985836624",
+              "source_title": "Biar tetep bisa jaga penampilan setiap hari, jangan lupa ..."
+            },
+            {
+              "term": "skincare antipenuaan",
+              "evidence": "2. SKINCARE ANTIPENUAAN Skin care ini juga banyak digunakan untuk melawan penuaan.",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/groups/aanexpressekspedisi/posts/2029168441828472",
+              "source_title": "Skincare viral pengambilan minggu depan'"
+            },
+            {
+              "term": "pink and purple eyeshadow",
+              "evidence": "menghasilkan look seperti: pink and purple eyeshadow, manik‑manik makeup",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@normalnederland/video/7715469125111385383",
+              "source_title": "Nieuw bij NORMAL: IsaDora, het populairste make-upmerk ..."
+            },
+            {
+              "term": "trend makeup",
+              "evidence": "tutorial ubah foto menjadi foto ai trend makeup style naykilla dengan hasil yang cantik, natural, dan aesthetic.",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@emycreatesart/video/7713661055272013074",
+              "source_title": "Heavily inspired by tutorial videos from the late 90s, early ..."
+            }
+          ]
+        },
+        {
+          "id": "rumah-tangga",
+          "name": "Rumah tangga",
+          "status": "ok",
+          "sources_seen": 14,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "perabotan rumah tangga",
+              "evidence": "belanja perabotan rumah tangga & dapur nggak perlu mahal",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgevUb9SD8Y",
+              "source_title": "Luvina Houseware | Grosir Perabotan Rumah Tangga on Instagram: \"“Ngapain sih upload konten tiap hari?” Ya biar warga Surabaya dan sekitarnya tau kalau belanja perab…\"",
+              "published_date": "2026-12-03"
+            },
+            {
+              "term": "peralatan memasak",
+              "evidence": "Produk yang ditawarkan kini mencakup tumbler, peralatan memasak (cookware), peralatan dapur elektrik berukuran kecil",
+              "signal": "mentioned",
+              "source_url": "https://mediaindonesia.com/ekonomi/963169/ritel-fisik-dan-digital-jadi-strategi-perluasan-pasar-perlengkapan-rumah-tangga",
+              "source_title": "Ritel Fisik dan Digital Jadi Strategi Perluasan Pasar Perlengkapan Rumah Tangga",
+              "published_date": "2026-12-02"
+            },
+            {
+              "term": "electric moka pot",
+              "evidence": "Menampilkan 739 produk untuk\n\n\"electric moka pot\"",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/electric-moka-pot",
+              "source_title": "Jual Electric Moka Pot Terlengkap - Harga Terbaru Desember 2026 & Cicilan 0%",
+              "published_date": "2026-12-03"
+            },
+            {
+              "term": "saringan pencuci tiris serbaguna",
+              "evidence": "BerryBliss – Saringan Pencuci Tiris Serbaguna Multifungsi Food Grade untuk Sayur, Buah, Beras & Bahan Masakan Dapur",
+              "signal": "mentioned",
+              "source_url": "https://omjebs.com/blog/menghitung-target-penghasilan-afiliasi-shopee-tiktok-lazada-per-bulan",
+              "source_title": "Menghitung Target Penghasilan Afiliasi Shopee, TikTok, Lazada per Bulan | Omjebs Blog",
+              "published_date": "2026-12-01"
+            },
+            {
+              "term": "silicone kitchen utensils set",
+              "evidence": "BREWSUNIQ - Light Khaki Silicone Kitchen Utensils Set Spatula Alat Masak Minimalis",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/kitchen-set-minimalis",
+              "source_title": "Dapur Cantik dengan Kitchen Set Minimalis Desember 2026",
+              "published_date": "2026-12-01"
+            },
+            {
+              "term": "rak bumbu dapur",
+              "evidence": "Rak Bumbu Dapur 7 in 1 Kitchen Set Tempat Bumbu 7 Toples Multifungsi Hemat Tempat",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/kitchen-set-minimalis",
+              "source_title": "Dapur Cantik dengan Kitchen Set Minimalis Desember 2026",
+              "published_date": "2026-12-01"
+            },
+            {
+              "term": "smoker grill",
+              "evidence": "Menampilkan 1.588 produk untuk\n\n\"smoker grill\"",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/smoker-grill",
+              "source_title": "Jual Smoker Grill Terdekat - Harga Murah & Grosir Desember 2026",
+              "published_date": "2026-12-02"
+            },
+            {
+              "term": "rak serbaguna",
+              "evidence": "#lunarsolfurniture #rakserbaguna #rakpajang #rakbuku #spacesaving",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgcB_g7TmS4",
+              "source_title": "Lunarsol Furniture | Home & Office Furniture Indonesia on Instagram: \"Ganti mood ruangan nggak harus selalu beli dua rak sekaligus ✨ Lewat LAZIO, kamu udah dapet konsep 2…\"",
+              "published_date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "fashion",
+          "name": "Fashion",
+          "status": "ok",
+          "sources_seen": 9,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "preppy style",
+              "evidence": "Preppy Style adalah Trend Fashion yang Lagi Hits, Ini Penjelasannya!",
+              "signal": "stated_trending",
+              "source_url": "https://3second.co.id/blog/preppy-style-adalah",
+              "source_title": "Preppy Style adalah Trend Fashion yang Lagi Hits, Ini ...",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "polo shirt",
+              "evidence": "Elemen seperti polo shirt, kemeja, kardigan, sweater, blazer, celana chino, dan rok lipit",
+              "signal": "mentioned",
+              "source_url": "https://3second.co.id/blog/preppy-style-adalah",
+              "source_title": "Preppy Style adalah Trend Fashion yang Lagi Hits, Ini ...",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "rok lipit",
+              "evidence": "Elemen seperti polo shirt, kemeja, kardigan, sweater, blazer, celana chino, dan rok lipit",
+              "signal": "mentioned",
+              "source_url": "https://3second.co.id/blog/preppy-style-adalah",
+              "source_title": "Preppy Style adalah Trend Fashion yang Lagi Hits, Ini ...",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "tabi flats",
+              "evidence": "sepatu atau sandal berdetail bulu serta tabi flats memberi opsi dengan karakter lebih menonjol",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgkHz_khQni",
+              "source_title": "So, what does fashion look like in 2027? 👀 A little ..."
+            },
+            {
+              "term": "tas wanita kekinian",
+              "evidence": "Mau beli produk Tas Wanita Kekinian Branded secara online?",
+              "signal": "mentioned",
+              "source_url": "https://shopee.co.id/list/Tas%20Wanita%20Kekinian/Branded",
+              "source_title": "Jual Tas Wanita Kekinian Branded Terlengkap & Harga ...",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "model baju muslim remaja",
+              "evidence": "Menampilkan 1.249 produk untuk\n\"model baju muslim remaja\"",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/model-baju-muslim-remaja",
+              "source_title": "Jual Model Baju Muslim Remaja Model & Desain Terbaru - Harga Desember 2026",
+              "published_date": "2026-12-02"
+            },
+            {
+              "term": "gamis wanita",
+              "evidence": "Gamis Wanita Model Terbaru Aleta bahan Crinkle Airflow Dress Wanita Kekinian Simple Elegan",
+              "signal": "mentioned",
+              "source_url": "https://shopee.co.id/list/Model/Baju%20Lebaran/Trend",
+              "source_title": "Jual Model Baju Lebaran Trend Terlengkap & Harga ...",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "dress muslim wanita",
+              "evidence": "Baju Gamis Dress Muslim Wanita Terbaru Busui Jumbo Size S - 3XL",
+              "signal": "mentioned",
+              "source_url": "https://shopee.co.id/list/Model/Baju%20Lebaran/Trend",
+              "source_title": "Jual Model Baju Lebaran Trend Terlengkap & Harga ...",
+              "published_date": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
