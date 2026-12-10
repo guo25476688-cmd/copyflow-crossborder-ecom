@@ -1,0 +1,604 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T15:20:21.232Z",
+  "label": "趋势词快照",
+  "note": "仅表示这些词在近期公开网页的搜索结果中出现过，不代表搜索量、销量或增长趋势；使用前请自行判断。",
+  "provider": {
+    "search": "tavily",
+    "model": "deepseek-flash"
+  },
+  "searches": 27,
+  "markets": [
+    {
+      "market": "en-US",
+      "categories": [
+        {
+          "id": "consumer-electronics",
+          "name": "Consumer electronics & accessories",
+          "status": "ok",
+          "sources_seen": 11,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "cordless cleaning series",
+              "evidence": "HAUSHOF Launches 24V Cordless Cleaning Series With an Interchangeable Battery Platform",
+              "signal": "mentioned",
+              "source_url": "https://www.prnewswire.com/news-releases/consumer-technology-latest-news/consumer-electronics-list",
+              "source_title": "All Consumer Electronics News and Press Releases from PR Newswire",
+              "published_date": "2026-12-08"
+            },
+            {
+              "term": "smart curtains",
+              "evidence": "The #TikTokMadeMeBuyIt trend has fueled demand for home decor items like galaxy projectors, smart curtains, and premium faux plants",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/topsellingitemsintheusa",
+              "source_title": "Top Selling Items in the USA 2025: Body Wash, Lip Tints & More",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "galaxy projectors",
+              "evidence": "The #TikTokMadeMeBuyIt trend has fueled demand for home decor items like galaxy projectors, smart curtains, and premium faux plants",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/topsellingitemsintheusa",
+              "source_title": "Top Selling Items in the USA 2025: Body Wash, Lip Tints & More",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "wireless ch",
+              "evidence": "Tech gadgets such as 3-in-1 wireless ch",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/topsellingitemsintheusa",
+              "source_title": "Top Selling Items in the USA 2025: Body Wash, Lip Tints & More",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "hair styling appliance",
+              "evidence": "The hair styling appliance is a perfect, affordable Christmas gift",
+              "signal": "mentioned",
+              "source_url": "https://www.thesun.co.uk/fabulous/41264060/aldi-brings-back-dyson-airwrap-dupe",
+              "source_title": "Aldi brings back Dyson Airwrap dupe to special buys TOMORROW - and it’s £430 cheaper than original",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "foldable 5-in-1 hairstyler",
+              "evidence": "AMBIANO Foldable 5-in-1 Hairstyler shown in folded and unfolded positions against a green background.",
+              "signal": "mentioned",
+              "source_url": "https://www.thesun.co.uk/fabulous/41264060/aldi-brings-back-dyson-airwrap-dupe",
+              "source_title": "Aldi brings back Dyson Airwrap dupe to special buys TOMORROW - and it’s £430 cheaper than original",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "used smart phones",
+              "evidence": "More and more people in China are buying used smart phones, as opposed to new ones",
+              "signal": "mentioned",
+              "source_url": "https://www.newsflare.com/video/950106/china-used-phone-sales-surge-in-china",
+              "source_title": "China: Used phone sales surge in China",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "smart home hub",
+              "evidence": "a 7-inch smart home hub (HomeView, launched 13 November 2026)",
+              "signal": "mentioned",
+              "source_url": "https://gadgetsnow.indiatimes.com/tech-news/why-iphone-duo-homeview-and-apple-tv-4k-are-sold-out-despite-rough-reviews/articleshow/136518292.cms",
+              "source_title": "Why iPhone Duo, HomeView And Apple TV 4K Are Sold Out Despite Rough Reviews",
+              "published_date": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "id": "home-kitchen",
+          "name": "Home & kitchen",
+          "status": "ok",
+          "sources_seen": 13,
+          "rejected_terms": 1,
+          "rejected_reasons": {
+            "term_not_in_evidence": 1
+          },
+          "terms": [
+            {
+              "term": "heated pillow",
+              "evidence": "WHAT’S NEW AT ALDI THIS WEEK? ❄️ HEATED PILLOWS, COSY WINTER BUYS & CHRISTMAS GIFTS!",
+              "signal": "mentioned",
+              "source_url": "https://www.youtube.com/watch?v=JqZRggjO3Rs",
+              "source_title": "WHAT’S NEW AT ALDI THIS WEEK? ❄️ HEATED PILLOWS, COSY WINTER BUYS & CHRISTMAS GIFTS!",
+              "published_date": "2026-12-07"
+            },
+            {
+              "term": "insulated food jar",
+              "evidence": "650ml Insulated Food Jar with Handle",
+              "signal": "mentioned",
+              "source_url": "https://www.amazon.com/gp/new-releases",
+              "source_title": "Amazon.com New Releases: The best-selling new & future releases on Amazon",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "sourdough kit",
+              "evidence": "These gifts for bakers include a KitchenAid shave ice attachment, a Rachael Ray bakeware set, sourdough kits and cookie cutters from $3.49.",
+              "signal": "mentioned",
+              "source_url": "https://www.koupon.ai/articles/deal-news/gifts-for-bakers-december-7-2026",
+              "source_title": "Gifts for Bakers 2026: KitchenAid and Sourdough Kits",
+              "published_date": "2026-12-07"
+            },
+            {
+              "term": "vegetable chopper",
+              "evidence": "Mueller The Real Original Pro Vegetable Chopper & Mandoline Slicer",
+              "signal": "mentioned",
+              "source_url": "https://www.nbcnews.com/select/shopping/best-cooking-gifts-2026-rcna607087",
+              "source_title": "The 41 Best Cooking Gifts in 2026, According to a Food Editor",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "stand mixer",
+              "evidence": "the Beautiful by Drew Barrymore 19113 stand mixer performed nearly as well in CR’s tests as the $500 KitchenAid Artisan stand mixer",
+              "signal": "mentioned",
+              "source_url": "https://www.newschannel5.com/money/consumer/consumer-reports/consumer-reports-shares-its-top-kitchen-gift-picks-for-the-holidays",
+              "source_title": "Consumer Reports shares its top kitchen gift picks for the holidays",
+              "published_date": "2026-12-08"
+            },
+            {
+              "term": "sous vide cooker",
+              "evidence": "A Chef's Knife That Vibrates · Sous Vide Cookers · A Vacuum Sealing Station",
+              "signal": "mentioned",
+              "source_url": "https://www.wfmz.com/features/what-the-tech/what-the-tech-tech-gifts-for-the-home-chef-6-kitchen-gadgets-worth-giving-this/article_e561bcd7-0b77-4b7a-a697-7a83af931060.html",
+              "source_title": "What the Tech? Tech gifts for the home chef: 6 kitchen gadgets worth giving this Christmas",
+              "published_date": "2026-12-09"
+            },
+            {
+              "term": "wireless meat thermometer",
+              "evidence": "MEATER Pro Wireless Meat Thermometer",
+              "signal": "mentioned",
+              "source_url": "https://www.wfmz.com/features/what-the-tech/what-the-tech-tech-gifts-for-the-home-chef-6-kitchen-gadgets-worth-giving-this/article_e561bcd7-0b77-4b7a-a697-7a83af931060.html",
+              "source_title": "What the Tech? Tech gifts for the home chef: 6 kitchen gadgets worth giving this Christmas",
+              "published_date": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "id": "beauty-personal-care",
+          "name": "Beauty & personal care",
+          "status": "ok",
+          "sources_seen": 14,
+          "rejected_terms": 3,
+          "rejected_reasons": {
+            "term_not_in_evidence": 3
+          },
+          "terms": [
+            {
+              "term": "body scrub",
+              "evidence": "Dove Sale 2026: Body Scrub and Beauty Bars 44% Off",
+              "signal": "mentioned",
+              "source_url": "https://www.koupon.ai/articles/deal-news/dove-sale-2026-december-8-2026",
+              "source_title": "Dove Sale 2026: Body Scrub and Beauty Bars 44% Off",
+              "published_date": "2026-12-08"
+            },
+            {
+              "term": "face serum",
+              "evidence": "The Top 5 Best Face Serum in 2026 - Must Watch Before Buying!",
+              "signal": "mentioned",
+              "source_url": "https://www.youtube.com/watch?v=OpqwHFskZT4",
+              "source_title": "The Top 5 Best Face Serum in 2026 - Must Watch Before Buying!",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "exosomes",
+              "evidence": "Why are exosomes trending in skincare?",
+              "signal": "stated_trending",
+              "source_url": "https://adoreyes.com/blogs/news/exoscript-md-med-spa-product-of-the-year-2026",
+              "source_title": "ExoScript MD Wins 2026 Med Spa Product of the Year – ADOREYES",
+              "published_date": "2026-12-03"
+            },
+            {
+              "term": "Bakuchiol Serum",
+              "evidence": "1\\. Bakuchiol Serum · 2. Toe Spacers",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/topsellingitemsintheusa",
+              "source_title": "Top Selling Items in the USA 2025: Body Wash, Lip Tints & More",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "tallow moisturizer",
+              "evidence": "From barrel fit jeans to tallow moisturizer, if you're looking for popular things to sell in 2026",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/topsellingitemsintheusa",
+              "source_title": "Top Selling Items in the USA 2025: Body Wash, Lip Tints & More",
+              "published_date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "id": "fitness-outdoor",
+          "name": "Fitness & outdoor",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "gym clothes",
+              "evidence": "Explore stylish and comfortable gym clothes to elevate your fitness game.",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/discover/gym-clothes?lang=en",
+              "source_title": "Gym Clothes - TikTok"
+            },
+            {
+              "term": "crossover flared leggings",
+              "evidence": "1. A pair of crossover flared leggings.",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/racheldunkel/activewear-pieces-gem-december-2026-an",
+              "source_title": "27 Activewear Pieces You'll Actually Want To Wear To The Gym ..."
+            },
+            {
+              "term": "textured leggings",
+              "evidence": "A pair of TikTok-famous textured leggings …",
+              "signal": "mentioned",
+              "source_url": "https://www.buzzfeed.com/racheldunkel/activewear-pieces-gem-december-2026-an",
+              "source_title": "27 Activewear Pieces You'll Actually Want To Wear To The Gym ..."
+            },
+            {
+              "term": "yoga socks",
+              "evidence": "Medium Length Women's Cotton Yoga Socks, Open Toe, Breathable, Anti-Slip Fitness Pilates Ballet Dance Socks for Indoor Sports",
+              "signal": "mentioned",
+              "source_url": "https://www.dhgate.com/wholesale/ballerina+grip+socks.html",
+              "source_title": "Buy Ballerina Grip Socks & Pilates Grip Socks Wholesale in Bulk | Dhgate",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "grip socks",
+              "evidence": "Buy Ballerina Grip Socks & Pilates Grip Socks Wholesale in Bulk",
+              "signal": "mentioned",
+              "source_url": "https://www.dhgate.com/wholesale/ballerina+grip+socks.html",
+              "source_title": "Buy Ballerina Grip Socks & Pilates Grip Socks Wholesale in Bulk | Dhgate",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "doorway pull-up bar",
+              "evidence": "5 Best Doorway Pull-Up Bars for Home in 2027",
+              "signal": "mentioned",
+              "source_url": "https://workouthealthy.com/blogs/reviews/best-pull-up-bar-for-doorway",
+              "source_title": "5 Best Doorway Pull-Up Bars for Home in 2027 – WorkoutHealthy",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "yoga pants",
+              "evidence": "Yoga Pants & Leggings Yoga Bras & Vests Yoga Equipment & Accessories",
+              "signal": "mentioned",
+              "source_url": "https://www.mountainwarehouse.com/nz/collections/summer-styles",
+              "source_title": "Summer Styles | Mountain Warehouse NZ",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "sports bras",
+              "evidence": "🩳 Athletic Shorts\n    - 🧘‍♀️ Yoga Pants\n    - 👙 Sports Bras",
+              "signal": "mentioned",
+              "source_url": "https://www.ripeak.com/blogs/case-study/the-most-popular-corporate-gifts-what-u-s-distributors-should-stock-and-sell-in-2026",
+              "source_title": "The Most Popular Corporate Gifts: What U.S. Distributors Should Stock – RIPEAK",
+              "published_date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "id": "pet-supplies",
+          "name": "Pet supplies",
+          "status": "ok",
+          "sources_seen": 16,
+          "rejected_terms": 5,
+          "rejected_reasons": {
+            "term_not_in_evidence": 2,
+            "evidence_not_in_source": 1,
+            "evidence_is_just_term": 2
+          },
+          "terms": [
+            {
+              "term": "dog hoodie",
+              "evidence": "Dog Hoodie & Sweater",
+              "signal": "mentioned",
+              "source_url": "https://www.sparkpaws.com/products/dog_hoodies_countries",
+              "source_title": "Around the World Dog Hoodies – SPARK PAWS",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "dog hair bows",
+              "evidence": "Results for small dog hair bows",
+              "signal": "mentioned",
+              "source_url": "https://www.dhgate.com/wholesale/small+dog+hair+bows.html",
+              "source_title": "Small Dog Hair Bows & Tiny Dog Hair Bows Wholesale - Durable & Stylish Accessories | Dhgate",
+              "published_date": "2026-12-08"
+            },
+            {
+              "term": "double dog bowl",
+              "evidence": "Double Dog Bowls For Small Dogs & Cats – Removable Stainless Steel With Non-Slip Base",
+              "signal": "mentioned",
+              "source_url": "https://bazantowo.pl/product/For-Small-Dogs-Cats-Removable-Stainless-Steel-With-Non-Slip/262913",
+              "source_title": "Double Dog Bowls For Small Dogs & Cats – Removable Stainless Steel With Non-Slip Base, Bowknot Decor, No-Spill Food & Water Set (White)",
+              "published_date": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "market": "id-ID",
+      "categories": [
+        {
+          "id": "elektronik-aksesoris",
+          "name": "Elektronik & aksesoris",
+          "status": "ok",
+          "sources_seen": 10,
+          "rejected_terms": 2,
+          "rejected_reasons": {
+            "term_not_in_evidence": 2
+          },
+          "terms": [
+            {
+              "term": "aksesori HP",
+              "evidence": "Lagi cari aksesori HP, perlengkapan gadget, atau aksesori komputer?",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgoN_KzS3Sz",
+              "source_title": "DESTINASI BATAM on Instagram: \"💻 LENGKAPI KEBUTUHAN GADGET & KOMPUTER KAMU DI SINI! 🔥 Lagi cari aksesori HP, perlengkapan gadget, a…\"",
+              "published_date": "2026-12-07"
+            },
+            {
+              "term": "aksesori komputer",
+              "evidence": "Lagi cari aksesori HP, perlengkapan gadget, atau aksesori komputer?",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgoN_KzS3Sz",
+              "source_title": "DESTINASI BATAM on Instagram: \"💻 LENGKAPI KEBUTUHAN GADGET & KOMPUTER KAMU DI SINI! 🔥 Lagi cari aksesori HP, perlengkapan gadget, a…\"",
+              "published_date": "2026-12-07"
+            },
+            {
+              "term": "pengisi daya portabel",
+              "evidence": "Aksesoris elektronik seperti earbud nirkabel dan pengisi daya portabel terus diminati",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/barang-barang-best-seller-tokopedia",
+              "source_title": "Barang Best Seller Tokopedia 2026: Tren Terlaris",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "headset nirkabel",
+              "evidence": "Headset Nirkabel | Headset Bluetooth True Wireless dengan fitur waterproof IPX5",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/yang-paling-laku-di-tokopedia",
+              "source_title": "Produk paling laku di Tokopedia 2026",
+              "published_date": "2026-12-06"
+            },
+            {
+              "term": "tripod aluminium",
+              "evidence": "Menampilkan 5.898 produk untuk\n\n\"tripod aluminium\"",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/tripod-aluminium",
+              "source_title": "Jual Tripod Aluminium Terbaru - Harga Murah Desember 2026 & Cicil 0%",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "aksesori gadget",
+              "evidence": "menghadirkan Hacipupu The Little Forest Mage dalam koleksi aksesori gadget edisi khusus",
+              "signal": "mentioned",
+              "source_url": "https://www.suaralandak.co.id/ugreen-hacipupu-pop-mart",
+              "source_title": "Ugreen Hadirkan Aksesori Hacipupu Kolaborasi Pop Mart",
+              "published_date": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "id": "kecantikan",
+          "name": "Kecantikan & perawatan diri",
+          "status": "ok",
+          "sources_seen": 19,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "tinted sunscreen",
+              "evidence": "37 Persen Perempuan Indonesia Kini Pilih Tinted Sunscreen sebagai Produk Riasan Harian",
+              "signal": "mentioned",
+              "source_url": "https://www.klikwarta.com/survei-37-persen-perempuan-indonesia-kini-pilih-tinted-sunscreen-sebagai-produk-riasan-harian",
+              "source_title": "Survei: 37 Persen Perempuan Indonesia Kini Pilih Tinted Sunscreen sebagai Produk Riasan Harian | Klikwarta.com",
+              "published_date": "2026-12-06"
+            },
+            {
+              "term": "face gems",
+              "evidence": "penggunaan “makeup accessories” berupa face gems, pearl stickers, stiker wajah",
+              "signal": "mentioned",
+              "source_url": "https://channelsatu.com/shopee-12-12-birthday-sale-dorong-tren-beauty-accessories-brand-makeup-lokal-punya-peluang-semakin-dikenal",
+              "source_title": "Shopee 12.12 Birthday Sale Dorong Tren Beauty Accessories, Brand Makeup Lokal Punya Peluang Semakin Dikenal - Channelsatu.com",
+              "published_date": "2026-12-06"
+            },
+            {
+              "term": "pearl stickers",
+              "evidence": "berupa face gems, pearl stickers, stiker wajah, hingga aksesori dengan efek metallic",
+              "signal": "mentioned",
+              "source_url": "https://channelsatu.com/shopee-12-12-birthday-sale-dorong-tren-beauty-accessories-brand-makeup-lokal-punya-peluang-semakin-dikenal",
+              "source_title": "Shopee 12.12 Birthday Sale Dorong Tren Beauty Accessories, Brand Makeup Lokal Punya Peluang Semakin Dikenal - Channelsatu.com",
+              "published_date": "2026-12-06"
+            },
+            {
+              "term": "hair tonic",
+              "evidence": "2 Varian Dove Hair Tonic, Solusi Perawatan Rambut Rontok Sehari-hari",
+              "signal": "mentioned",
+              "source_url": "https://shopping.tribunnews.com/2026/12/08/2-varian-dove-hair-tonic-solusi-perawatan-rambut-rontok-sehari-hari",
+              "source_title": "2 Varian Dove Hair Tonic, Solusi Perawatan Rambut Rontok Sehari-hari - Tribunshopping.com",
+              "published_date": "2026-12-08"
+            },
+            {
+              "term": "hair oil",
+              "evidence": "Mustika Ratu Hair Oil Cem Ceman adalah minyak rambut tradisional",
+              "signal": "mentioned",
+              "source_url": "https://www.k24klik.com/p/mustika-ratu-hair-oil-cem-ceman-175ml-44565",
+              "source_title": "Mustika Ratu Hair Oil Cem Ceman 175 Ml - Manfaat, Do...",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "body lotion",
+              "evidence": "OEM Custom Body Lotion Deep Hydration",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/barang-barang-best-seller-tokopedia",
+              "source_title": "Barang Best Seller Tokopedia 2026: Tren Terlaris",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "hair styling pomade",
+              "evidence": "113g Hair Styling Pomade Men",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/barang-barang-best-seller-tokopedia",
+              "source_title": "Barang Best Seller Tokopedia 2026: Tren Terlaris",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "sheet facial mask",
+              "evidence": "Korean Sheet Facial Mask Private Label",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/produk-terlaris-shopee-indonesia-2025",
+              "source_title": "Produk Terlaris Shopee Indonesia 2025: Tren & Rekomendasi",
+              "published_date": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "id": "rumah-tangga",
+          "name": "Rumah tangga",
+          "status": "ok",
+          "sources_seen": 9,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "meja setrika lipat",
+              "evidence": "Meja Setrika Lipat Tabletop Zigzag 1425 Rp 249.900",
+              "signal": "mentioned",
+              "source_url": "https://www.ruparupa.com/c/rumah-tangga.html",
+              "source_title": "Jual Peralatan Rumah Tangga Lengkap - Harga Promo Desember 2026",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "keset kamar mandi",
+              "evidence": "Forhom Keset Kamar Mandi Diatomite Hard Solid 40x60 cm",
+              "signal": "mentioned",
+              "source_url": "https://www.ruparupa.com/c/rumah-tangga.html",
+              "source_title": "Jual Peralatan Rumah Tangga Lengkap - Harga Promo Desember 2026",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "jam dinding",
+              "evidence": "Forhom Jam Dinding Dengan Suction Random Rp 59.900",
+              "signal": "mentioned",
+              "source_url": "https://www.ruparupa.com/c/rumah-tangga.html",
+              "source_title": "Jual Peralatan Rumah Tangga Lengkap - Harga Promo Desember 2026",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "alat dapur",
+              "evidence": "Buat kalian yang lagi cari perlengkapan rumah tangga, alat dapur, sampai perabotan harian yang praktis",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/Dgpn6JaSgQc",
+              "source_title": "Buat kalian yang lagi cari perlengkapan rumah tangga, alat ..."
+            },
+            {
+              "term": "sendok saringan masak",
+              "evidence": "Sendok saringan masak dengan bahan stainless kokoh ini cocok buat mengambil gorengan",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@hai.mom_store/video/7717317900415077640",
+              "source_title": "Ibu-ibu pasti suka alat dapur yang fungsinya jelas dan ..."
+            },
+            {
+              "term": "rak serbaguna dapur",
+              "evidence": "Rak Serbaguna Dapur Stainless Steel IN16",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/photo.php?fbid=1693282008918027&set=a.394017155511192&type=3",
+              "source_title": "Dapur sempit bukan alasan buat berantakan 😌 Rak ..."
+            },
+            {
+              "term": "lemari hias",
+              "evidence": "Siapa bilang lemari hias cuma buat pajang pajangan?",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/Dgl8zZNSxlm",
+              "source_title": "MORE FURNITURE |  Toko Furniture & Custom Interior Surabaya on Instagram: \"Siapa bilang lemari hias cuma buat pajang pajangan? 👀 𝐃𝐞𝐧𝐯𝐞𝐫 𝐒𝐞𝐫𝐢𝐞𝐬 𝐝𝐚𝐫𝐢 𝐌𝐎𝐑𝐄 𝐅𝐮𝐫𝐧𝐢𝐭𝐮𝐫𝐞 𝐩𝐮𝐧𝐲𝐚 𝐝𝐞𝐬𝐚𝐢𝐧…\"",
+              "published_date": "2026-12-06"
+            },
+            {
+              "term": "rak ambalan minimalis",
+              "evidence": "Rak ambalan minimalis yang cocok buat menata buku, tanaman kecil, dan dekorasi favorit.",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DguhVtvzEve",
+              "source_title": "Pajang dekorasi Natal jadi lebih cantik dan rapi deh ..."
+            }
+          ]
+        },
+        {
+          "id": "fashion",
+          "name": "Fashion",
+          "status": "ok",
+          "sources_seen": 18,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "dress plisket",
+              "evidence": "Salah satu model dress kekinian yang lagi digandrungi banyak wanita adalah dress plisket atau pleated dress",
+              "signal": "mentioned",
+              "source_url": "https://www.zalora.co.id/c/women/pakaian/dress/c-3/scat-25",
+              "source_title": "Jual Dress Wanita Original Terbaru | ZALORA Indonesia ®",
+              "published_date": "2026-12-06"
+            },
+            {
+              "term": "kaos oversize",
+              "evidence": "Menampilkan 2.1jt+ produk untuk\n\n\"kaos oversize\"",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/kaos-oversize",
+              "source_title": "Celana Kaos Oversize Untuk Tampil Trendy dan Nyaman! Desember 2026 - Tokopedia",
+              "published_date": "2026-12-05"
+            },
+            {
+              "term": "hijab bergo",
+              "evidence": "Salah satu model yang banyak dikenal karena kepraktisannya adalah hijab bergo atau kerudung instan.",
+              "signal": "mentioned",
+              "source_url": "https://rri.co.id/ternate/budaya/2954019/hijab-bergo-kerudung-instan-yang-kian-digemari-berbagai-kalangan",
+              "source_title": "Hijab Bergo, Kerudung Instan yang Kian Digemari Berbagai Kalangan - RRI.co.id",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "kerudung instan",
+              "evidence": "Salah satu model yang banyak dikenal karena kepraktisannya adalah hijab bergo atau kerudung instan.",
+              "signal": "mentioned",
+              "source_url": "https://rri.co.id/ternate/budaya/2954019/hijab-bergo-kerudung-instan-yang-kian-digemari-berbagai-kalangan",
+              "source_title": "Hijab Bergo, Kerudung Instan yang Kian Digemari Berbagai Kalangan - RRI.co.id",
+              "published_date": "2026-12-04"
+            },
+            {
+              "term": "gamis syar i set",
+              "evidence": "Menampilkan 110 produk untuk\n\n\"gamis syar i set\"",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/gamis-syar-i-set",
+              "source_title": "Jual Gamis Syar I Set Model & Desain Terbaru - Harga Desember 2026",
+              "published_date": "2026-12-07"
+            },
+            {
+              "term": "abaya",
+              "evidence": "Abaya kini semakin populer di kalangan generasi Z sebagai salah satu pilihan busana modest fashion yang modern dan kekinian.",
+              "signal": "stated_trending",
+              "source_url": "https://bantentv.com/gaya-hidup/fashion/abaya-makin-digemari-gen-z-5-brand-lokal-ini-bisa-jadi-inspirasi-outfit-modest",
+              "source_title": "Abaya Makin Digemari Gen Z, 5 Brand Lokal Ini Bisa Jadi Inspirasi Outfit Modest",
+              "published_date": "2026-12-08"
+            },
+            {
+              "term": "khimar",
+              "evidence": "Padukan khimar dengan bawahan longgar seperti jeans gombrong atau kulot",
+              "signal": "mentioned",
+              "source_url": "https://wolipop.detik.com/hijab-update/d-8787042/7-gaya-abaya-gen-z-yang-anti-kaku-tips-padu-padan-pilih-warna-kekinian/amp",
+              "source_title": "7 Gaya Abaya Gen Z yang Anti Kaku: Tips Padu Padan & Pilih Warna Kekinian",
+              "published_date": "2026-12-07"
+            },
+            {
+              "term": "polo shirt",
+              "evidence": "Cowok bisa memadukan polo shirt dengan celana chino",
+              "signal": "mentioned",
+              "source_url": "https://3second.co.id/blog/preppy-style-adalah",
+              "source_title": "Preppy Style adalah Trend Fashion yang Lagi Hits, Ini Penjelasannya! | 3Second Official",
+              "published_date": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
