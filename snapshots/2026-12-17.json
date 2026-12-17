@@ -1,0 +1,637 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:12:50.652Z",
+  "label": "趋势词快照",
+  "note": "仅表示这些词在近期公开网页的搜索结果中出现过，不代表搜索量、销量或增长趋势；使用前请自行判断。",
+  "provider": {
+    "search": "tavily",
+    "model": "deepseek-flash"
+  },
+  "searches": 27,
+  "markets": [
+    {
+      "market": "en-US",
+      "categories": [
+        {
+          "id": "consumer-electronics",
+          "name": "Consumer electronics & accessories",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 1,
+          "rejected_reasons": {
+            "term_not_in_evidence": 1
+          },
+          "terms": [
+            {
+              "term": "wireless earbuds",
+              "evidence": "\"Wireless earbuds\" consistently showed higher search interest than \"smartwatches\" throughout the period 1.",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-electronic-mobile-products-in-china-market",
+              "source_title": "Trending Electronic Mobile Products in China Market",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "smartwatches",
+              "evidence": "\"Smartwatches\" maintained a relatively low and stable search interest, with minor fluctuations 1.",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-electronic-mobile-products-in-china-market",
+              "source_title": "Trending Electronic Mobile Products in China Market",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "laptop power bank",
+              "evidence": "Anker Laptop Power Bank, 25,000mAh | 20,299 | $108.58 | $58.36 | 4.6",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/top-seller-today-on-amazon-in-electronics",
+              "source_title": "Top Seller Today on Amazon in Electronics: 2025's Hottest Gadgets",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "wired gaming earbuds",
+              "evidence": "Yeabomy Wired Gaming Earbuds | 4.2 | 2,832 | $18.99",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/amazon_best_selling_earbuds",
+              "source_title": "Amazon Best Selling Earbuds 2025: Top Models & Expert Reviews",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "wireless charging pad",
+              "evidence": "Wondering which wireless charging pads fits your needs best? Let's find out together.",
+              "signal": "mentioned",
+              "source_url": "https://www.youtube.com/watch?v=c-TG_NE0Ykg",
+              "source_title": "Best Wireless Earbuds Reviewed in This Video",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "robot vacuum and mop",
+              "evidence": "eufy Omni E25 Robot Vacuum and Mop Apple's over-ear headphones hit a new low price this week",
+              "signal": "mentioned",
+              "source_url": "https://benable.com/rizkynationn45/best-viral-tech-gadgets-in-2027-14be",
+              "source_title": "Best Viral Tech & Gadgets in 2027",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "smart translator device",
+              "evidence": "2025 Trending Smart Translator Device with AI Language Translator ChatGPT Intelligence Photo Translation",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/plp/viral-gadgets-2026-china",
+              "source_title": "Viral Gadgets 2026 China: AI Innovations",
+              "published_date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "id": "home-kitchen",
+          "name": "Home & kitchen",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 1,
+          "rejected_reasons": {
+            "term_not_in_evidence": 1
+          },
+          "terms": [
+            {
+              "term": "robot vacuum",
+              "evidence": "Shark Matrix Self-Emptying Robot Vacuum RV2320S$299.99Best Buy",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/new-home-and-kitchen-smart-products-trend-2025",
+              "source_title": "2025 Smart Home & Kitchen Trends: New Product Innovations Revealed",
+              "published_date": "2026-12-13"
+            },
+            {
+              "term": "nonstick fry pans",
+              "evidence": "Amazon data reveals distinct trends for trending nonstick fry pans and cookware sets, woks and stir-fry pans",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/trending-home-kitchen-products-on-amazon",
+              "source_title": "Top Trending Home Kitchen Products on Amazon: 2025's Best Sellers",
+              "published_date": "2026-12-13"
+            },
+            {
+              "term": "backsplash decals",
+              "evidence": "We’re seeing appetite for basic tools like plates and cookout tools as well as decorative upgrades like backsplash decals.",
+              "signal": "mentioned",
+              "source_url": "https://www.etsy.com/seller-handbook/article/878285829792",
+              "source_title": "Trending Now: Everyday Items on Etsy",
+              "published_date": "2026-12-15"
+            },
+            {
+              "term": "reusable cleaning cloths",
+              "evidence": "The chart illustrates that search interest for \"reusable cleaning cloths\" peaked in April 2025",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-home-and-kitchen-cleaning-products-2025",
+              "source_title": "Trending Home & Kitchen Cleaning Products 2025",
+              "published_date": "2026-12-13"
+            },
+            {
+              "term": "under sink mat",
+              "evidence": "Jin&Bao Under Sink Mat 19\" x 19\" Waterproof Silicone Cabinet Kitchen Liner",
+              "signal": "mentioned",
+              "source_url": "https://benable.com/anggunana/25-trending-amazon-products-everyone-s-buying-right-now-december-2026-e7",
+              "source_title": "25 Trending Amazon Products Everyone's Buying Right Now (December 2026)",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "milk frother wand",
+              "evidence": "Zulay Kitchen Powerful Milk Frother Wand, Coffee Frother Handheld, Black",
+              "signal": "mentioned",
+              "source_url": "https://benable.com/anggunana/25-trending-amazon-products-everyone-s-buying-right-now-december-2026-e7",
+              "source_title": "25 Trending Amazon Products Everyone's Buying Right Now (December 2026)",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "drawer organizers",
+              "evidence": "3️⃣ 25 PCS Plastic Drawer Organizers Set",
+              "signal": "mentioned",
+              "source_url": "https://www.youtube.com/watch?v=kWPDpTvnino",
+              "source_title": "2026's Best Home Organization Products Ranked",
+              "published_date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "id": "beauty-personal-care",
+          "name": "Beauty & personal care",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 1,
+          "rejected_reasons": {
+            "term_not_in_evidence": 1
+          },
+          "terms": [
+            {
+              "term": "copper peptides",
+              "evidence": "Searches for copper peptides skyrocketed, while PDRN — the salmon DNA-derived ingredient that’s gone viral",
+              "signal": "stated_trending",
+              "source_url": "https://beautynewsdaily.com/google-year-in-search-2026-beauty",
+              "source_title": "Google Year in Search 2026: Top Trending Beauty Searches",
+              "published_date": "2026-12-10"
+            },
+            {
+              "term": "lip treatment",
+              "evidence": "Prada Beauty dropped a new “hybrid lip treatment” Lip Jelly, a “balm-to-jelly” formula",
+              "signal": "mentioned",
+              "source_url": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-10",
+              "source_title": "Weekly Drop Watch: Reformation x Ciara Miller, Damson Madder, Cecilie Bahnsen x Alpha Industries and More - Fashionista",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "micellar cleansing gel",
+              "evidence": "This oil-free micellar cleansing gel dissolves makeup, sunscreen, and excess sebum without stripping the skin.",
+              "signal": "mentioned",
+              "source_url": "https://www.prevention.com/beauty/skin-care/a74665639/best-beauty-skincare-launches-2026",
+              "source_title": "45 Best New Skincare and Beauty Products of 2026, According to Editors",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "LED light therapy mask",
+              "evidence": "Popular picks include multi-styler hair tools, LED light therapy masks, microcurrent facial devices and high-tech skincare gadgets.",
+              "signal": "stated_trending",
+              "source_url": "https://www.ulta.com/shop/gifts/by-category/high-tech-tools?page=2",
+              "source_title": "High-Tech Tools - Gifts - 69 Products | Ulta Beauty",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "microcurrent facial device",
+              "evidence": "Popular picks include multi-styler hair tools, LED light therapy masks, microcurrent facial devices and high-tech skincare gadgets.",
+              "signal": "stated_trending",
+              "source_url": "https://www.ulta.com/shop/gifts/by-category/high-tech-tools?page=2",
+              "source_title": "High-Tech Tools - Gifts - 69 Products | Ulta Beauty",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "batana oil",
+              "evidence": "Batana Oil for Hair Growth Dr Sebi",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/hot-selling-beauty-bestsellers-2025",
+              "source_title": "hot selling beauty bestsellers 2025: Top Picks",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "silicone face scrubber",
+              "evidence": "VWMYQ Face Scrubber, Silicone Face Scrubber for Men",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/hot-selling-beauty-bestsellers-2025",
+              "source_title": "hot selling beauty bestsellers 2025: Top Picks",
+              "published_date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "id": "fitness-outdoor",
+          "name": "Fitness & outdoor",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "fitness tracker",
+              "evidence": "You don't have to spend a small fortune to track your steps, workouts and heart rate with one of the best cheap fitness trackers.",
+              "signal": "mentioned",
+              "source_url": "https://www.techradar.com/health-fitness/fitness-trackers",
+              "source_title": "Fitness Trackers Coverage | TechRadar",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "massage gun",
+              "evidence": "Products that aid in muscle recovery, like massage guns and foam rollers, are highly sought after",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/biz-cheap/fitness-low-cost",
+              "source_title": "Fitness Low Cost: Affordable & Effective Workout Gear",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "foam roller",
+              "evidence": "Products that aid in muscle recovery, like massage guns and foam rollers, are highly sought after",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/biz-cheap/fitness-low-cost",
+              "source_title": "Fitness Low Cost: Affordable & Effective Workout Gear",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "yoga mat",
+              "evidence": "Yoga mats maintain steady high-volume sales Amazon.",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/best-selling-fitness-products-on-amazon",
+              "source_title": "Best Selling Fitness Products on Amazon in 2026",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "weighted vest",
+              "evidence": "Trending niche; \"Weighted vests\" showing strong momentum Wjla.",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/best-selling-fitness-products-on-amazon",
+              "source_title": "Best Selling Fitness Products on Amazon in 2026",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "resistance bands",
+              "evidence": "a yoga mat, adjustable dumbbells, resistance bands, a badminton kit and a hand gripper.",
+              "signal": "mentioned",
+              "source_url": "https://couponsjob.com/sports-fitness-deals-in-india-14-december-2026",
+              "source_title": "Sports Fitness Deals in India 14 December 2026: Quick Shel Yoga Mat, Adrenex Dumbbells, Jager-Smith Badminton Kit and More Top 5 Best Sellers - couponsjob",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "adjustable dumbbells",
+              "evidence": "a yoga mat, adjustable dumbbells, resistance bands, a badminton kit and a hand gripper.",
+              "signal": "mentioned",
+              "source_url": "https://couponsjob.com/sports-fitness-deals-in-india-14-december-2026",
+              "source_title": "Sports Fitness Deals in India 14 December 2026: Quick Shel Yoga Mat, Adrenex Dumbbells, Jager-Smith Badminton Kit and More Top 5 Best Sellers - couponsjob",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "camping lantern",
+              "evidence": "LED Camping Lantern, Consciot Battery Powered LED Lantern Flashlight, 1000LM",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/brands-best-selling-camping",
+              "source_title": "Best Selling Camping Brands 2025",
+              "published_date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "id": "pet-supplies",
+          "name": "Pet supplies",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "GPS dog fence",
+              "evidence": "11 Huge Trending Pet Products (2025 & 2026) · 1. GPS Dog Fence · 2. Lick Mats",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/top_trending_pet_products",
+              "source_title": "Top Trending Pet Products 2025: Health Tech & Eco Innovations Revealed",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "lick mats",
+              "evidence": "11 Huge Trending Pet Products (2025 & 2026) · 1. GPS Dog Fence · 2. Lick Mats · 3. Airtag Collar",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/top_trending_pet_products",
+              "source_title": "Top Trending Pet Products 2025: Health Tech & Eco Innovations Revealed",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "slow feeder",
+              "evidence": "4. Dog Car Bed · 5. Collagen Stick · 6. Slow Feeder ...",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/top_trending_pet_products",
+              "source_title": "Top Trending Pet Products 2025: Health Tech & Eco Innovations Revealed",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "pet grooming tools",
+              "evidence": "Google Trends data for pet products from April 2025 to April 2026 shows fluctuating but generally increasing interest in \"pet grooming tools,\"",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/trending-pet-products-on-shopify-2025",
+              "source_title": "Trending Pet Products on Shopify 2025",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "automatic pet feeders",
+              "evidence": "generally increasing interest in \"pet grooming tools,\" \"automatic pet feeders,\" and \"pet travel carriers\" 2.",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-pet-products-on-shopify-2025",
+              "source_title": "Trending Pet Products on Shopify 2025",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "pet travel carriers",
+              "evidence": "\"pet grooming tools,\" \"automatic pet feeders,\" and \"pet travel carriers\" 2.",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-pet-products-on-shopify-2025",
+              "source_title": "Trending Pet Products on Shopify 2025",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "interactive cat toys",
+              "evidence": "particularly \"Pet Grooming Brushes and Deshedding Tools,\" \"Interactive Cat Toys and Accessories Set,\"",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-pet-supplies-and-accessories-2025",
+              "source_title": "Trending Pet Supplies and Accessories 2025: What's New?",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "GPS pet tracker",
+              "evidence": "\"GPS pet tracker\" also experienced a peak in April 2026 with a normalized value of 53",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-smart-pet-products-2025",
+              "source_title": "Trending Smart Pet Products 2025",
+              "published_date": "2026-12-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "market": "id-ID",
+      "categories": [
+        {
+          "id": "elektronik-aksesoris",
+          "name": "Elektronik & aksesoris",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 2,
+          "rejected_reasons": {
+            "term_not_in_evidence": 2
+          },
+          "terms": [
+            {
+              "term": "TWS",
+              "evidence": "Mulai dari charger, kabel data, TWS, headset, holder,",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/groups/1713626385541644/posts/4670844393153147",
+              "source_title": "promo akhir tahun semua aksesoris hp diskon 50%"
+            },
+            {
+              "term": "headset",
+              "evidence": "Mulai dari charger, kabel data, TWS, headset, holder,",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/groups/1713626385541644/posts/4670844393153147",
+              "source_title": "promo akhir tahun semua aksesoris hp diskon 50%"
+            },
+            {
+              "term": "charger",
+              "evidence": "Mulai dari charger, kabel data, TWS, headset, holder,",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/groups/1713626385541644/posts/4670844393153147",
+              "source_title": "promo akhir tahun semua aksesoris hp diskon 50%"
+            },
+            {
+              "term": "kabel data",
+              "evidence": "Mulai dari charger, kabel data, TWS, headset, holder,",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/groups/1713626385541644/posts/4670844393153147",
+              "source_title": "promo akhir tahun semua aksesoris hp diskon 50%"
+            },
+            {
+              "term": "headphone nirkabel",
+              "evidence": "# Headphone Nirkabel Jadi Pendorong Pertumbuhan",
+              "signal": "mentioned",
+              "source_url": "https://selular.id/2026/12/pasar-audio-global-turun-35-headphone-nirkabel-justru-tumbuh",
+              "source_title": "Pasar Audio Global Turun 3,5%, Headphone Nirkabel Justru Tumbuh | Selular.ID",
+              "published_date": "2026-12-10"
+            },
+            {
+              "term": "pengisi daya portabel",
+              "evidence": "Aksesoris elektronik seperti earbud nirkabel dan pengisi daya portabel terus diminati karena kebutuhan akan perangkat pendukung gadget sehari-hari.",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/barang-barang-best-seller-tokopedia",
+              "source_title": "Barang Best Seller Tokopedia 2026: Tren Terlaris",
+              "published_date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "id": "kecantikan",
+          "name": "Kecantikan & perawatan diri",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "milis cream",
+              "evidence": "# milis cream benefits",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/milis-cream-benefits",
+              "source_title": "Milis Cream Benefits: 2026 Skincare Trends",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "lazy cream",
+              "evidence": "GMEELAN Gluta Brightening Lazy Cream",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/milis-cream-benefits",
+              "source_title": "Milis Cream Benefits: 2026 Skincare Trends",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "sun cream",
+              "evidence": "Beauty Of Joseon Rice Sun Cream",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/milis-cream-benefits",
+              "source_title": "Milis Cream Benefits: 2026 Skincare Trends",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "facial wash",
+              "evidence": "# facial wash paling laris di indonesia",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/id/facial-wash-paling-laris-di-indonesia",
+              "source_title": "Facial Wash Paling Laris di Indonesia 2025",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "facial scrub",
+              "evidence": "Aloe Vera Facial Scrub",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/facial-wash-paling-laris-di-indonesia",
+              "source_title": "Facial Wash Paling Laris di Indonesia 2025",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "scalp cleansing shampoo",
+              "evidence": "Menampilkan 133 produk untuk\n\n\"scalp cleansing shampoo\"(1 - 60dari133)",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/scalp-cleansing-shampoo",
+              "source_title": "Jual Scalp Cleansing Shampoo Murah & Terbaik - Harga Terbaru Desember 2026",
+              "published_date": "2026-12-10"
+            },
+            {
+              "term": "anti dandruff shampoo",
+              "evidence": "Dancoly Green Tea Anti Dandruff Shampoo / For Dandruff Hair or Hair With Abnormal Sebum Secretion",
+              "signal": "mentioned",
+              "source_url": "https://rekomendit.detik.com/perawatan-dan-kecantikan/6693/ketombe-membandel-ini-pilihan-sampo-untuk-merawat-kulit-kepala",
+              "source_title": "Ketombe Membandel? Ini Pilihan Sampo untuk Merawat Kulit Kepala | Rekomendit",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "body mist",
+              "evidence": "Wangi Tanpa Terasa Berlebihan, Ini Body Mist Rp100 Ribuan untuk Perayaan Natal",
+              "signal": "mentioned",
+              "source_url": "https://www.liputan6.com/lifestyle/read/8353759/wangi-tanpa-terasa-berlebihan-ini-body-mist-rp100-ribuan-untuk-perayaan-natal",
+              "source_title": "Wangi Tanpa Terasa Berlebihan, Ini Body Mist Rp100 Ribuan untuk Perayaan Natal",
+              "published_date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "rumah-tangga",
+          "name": "Rumah tangga",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "spoon rest",
+              "evidence": "Makanya aku pakai spoon rest dan pot lid holder stainless ini.",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/Dg7M4o7z_6C",
+              "source_title": "SukaKonten on Instagram: \"Sendok yang diletakkan sembarangan bikin kompor dan meja kotor, belum lagi tutup panci yang basah da…\"",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "pot lid holder",
+              "evidence": "Makanya aku pakai spoon rest dan pot lid holder stainless ini.",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/Dg7M4o7z_6C",
+              "source_title": "SukaKonten on Instagram: \"Sendok yang diletakkan sembarangan bikin kompor dan meja kotor, belum lagi tutup panci yang basah da…\"",
+              "published_date": "2026-12-14"
+            },
+            {
+              "term": "rak susun 3 tingkat",
+              "evidence": "Rak susun 3 tingkat ini nggak cuma fungsional, tapi tampilannya juga estetik.",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/reel/DgzU70PyWfv",
+              "source_title": "Bunhouseware on Instagram: \"Meja jadi lebih rapi, barang-barang juga nggak lagi berserakan! 🤩 Rak susun 3 tingkat ini nggak cuma…\"",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "rak penyimpanan bertingkat",
+              "evidence": "2-5 Tier Storage Rack With Wheels – Rak penyimpanan bertingkat yang praktikal dengan",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/thecekodok/videos/-rumah-selalu-nampak-bersepah-ini-solusi-penyimpanan-yang-wajib-ada-2-5-tier-sto/1475241938029551",
+              "source_title": "Rumah selalu nampak bersepah? Ini solusi penyimpanan ..."
+            },
+            {
+              "term": "spatula silikon",
+              "evidence": "Contoh produk yang bisa dijual antara lain:\n1. Spatula silikon.",
+              "signal": "mentioned",
+              "source_url": "https://www.dwisu.web.id/2026/12/produk-potensial-dijual-online.html",
+              "source_title": "13 Produk Potensial Dijual Online yang Bisa Menghasilkan Keuntungan! Peluang Bisnis Menjanjikan di Era Digital - Dwisu Web Id",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "cetakan kue",
+              "evidence": "Contoh produk yang bisa dijual antara lain:\n1. Spatula silikon.\n2. Cetakan kue.",
+              "signal": "mentioned",
+              "source_url": "https://www.dwisu.web.id/2026/12/produk-potensial-dijual-online.html",
+              "source_title": "13 Produk Potensial Dijual Online yang Bisa Menghasilkan Keuntungan! Peluang Bisnis Menjanjikan di Era Digital - Dwisu Web Id",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "wadah makanan",
+              "evidence": "2. Cetakan kue.\n3. Wadah makanan.",
+              "signal": "mentioned",
+              "source_url": "https://www.dwisu.web.id/2026/12/produk-potensial-dijual-online.html",
+              "source_title": "13 Produk Potensial Dijual Online yang Bisa Menghasilkan Keuntungan! Peluang Bisnis Menjanjikan di Era Digital - Dwisu Web Id",
+              "published_date": "2026-12-12"
+            },
+            {
+              "term": "rak penyimpanan dapur",
+              "evidence": "7. Loyang kue.\n8. Rak penyimpanan dapur.",
+              "signal": "mentioned",
+              "source_url": "https://www.dwisu.web.id/2026/12/produk-potensial-dijual-online.html",
+              "source_title": "13 Produk Potensial Dijual Online yang Bisa Menghasilkan Keuntungan! Peluang Bisnis Menjanjikan di Era Digital - Dwisu Web Id",
+              "published_date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "id": "fashion",
+          "name": "Fashion",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 2,
+          "rejected_reasons": {
+            "term_not_in_evidence": 2
+          },
+          "terms": [
+            {
+              "term": "ripped skinny jeans",
+              "evidence": "Tren di Amazon menunjukkan minat yang bervariasi pada kategori pakaian pria, dengan fokus pada ripped skinny jeans dan ripped denim shorts & jeans",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/id/tren-fashion-pria-di-indonesia",
+              "source_title": "Tren Fashion Pria 2026 di Indonesia: Gaya Nyaman & Berkelanjutan",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "ripped denim shorts",
+              "evidence": "dengan fokus pada ripped skinny jeans dan ripped denim shorts & jeans, serta slim f",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/tren-fashion-pria-di-indonesia",
+              "source_title": "Tren Fashion Pria 2026 di Indonesia: Gaya Nyaman & Berkelanjutan",
+              "published_date": "2026-12-11"
+            },
+            {
+              "term": "batik pria",
+              "evidence": "Pilihan motif batik pria kini semakin beragam dan tidak lagi terpaku pada pakem tradisional yang kaku.",
+              "signal": "mentioned",
+              "source_url": "https://lifestyle.kompas.com/read/2026/12/13/143848720/pergeseran-tren-motif-batik-pria-dari-kontemporer-ke-klasik",
+              "source_title": "Pergeseran Tren Motif Batik Pria, dari Kontemporer ke Klasik",
+              "published_date": "2026-12-13"
+            },
+            {
+              "term": "checked shirt",
+              "evidence": "British television presenter Holly Willoughby has brought renewed attention to checked shirts by wearing a red Levi's Juna Western shirt",
+              "signal": "mentioned",
+              "source_url": "https://cwibc.co.id/en/holly-willoughby-red-checked-shirt",
+              "source_title": "Holly Willoughby Revives the Red Checked Shirt Trend",
+              "published_date": "2026-12-10"
+            },
+            {
+              "term": "sepatu loafers pria",
+              "evidence": "Konten ini menampilkan sepatu loafers pria dan wanita dengan pesan agar pria bertubuh pendek tidak memakai model sepatu tertentu.",
+              "signal": "mentioned",
+              "source_url": "https://www.tiktok.com/@farhanbashel/video/7719867831176809729",
+              "source_title": "Men to men, cowo 2027 harus paham ini! ..."
+            },
+            {
+              "term": "sling bag",
+              "evidence": "Mulai dari handbag elegan, sling bag praktis, flat shoes yang nyaman, hingga sneakers kasual untuk menemani aktivitas sehari-hari.",
+              "signal": "mentioned",
+              "source_url": "https://www.suara.com/lifestyle/2026/12/14/121833/10-tas-dan-sepatu-brand-lokal-untuk-kado-hari-ibu-cantik-dan-fungsional",
+              "source_title": "10 Tas dan Sepatu Brand Lokal untuk Kado Hari Ibu, Cantik dan Fungsional",
+              "published_date": "2026-12-14"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
