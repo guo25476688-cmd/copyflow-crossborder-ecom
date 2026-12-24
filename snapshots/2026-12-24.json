@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:22:26.480Z",
+  "label": "趋势词快照",
+  "note": "仅表示这些词在近期公开网页的搜索结果中出现过，不代表搜索量、销量或增长趋势；使用前请自行判断。",
+  "provider": {
+    "search": "tavily",
+    "model": "deepseek-flash"
+  },
+  "searches": 27,
+  "markets": [
+    {
+      "market": "en-US",
+      "categories": [
+        {
+          "id": "consumer-electronics",
+          "name": "Consumer electronics & accessories",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "wireless earbuds",
+              "evidence": "Search interest for \"wireless earbuds\" remained consistently high throughout the year",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/aliexpress_trending",
+              "source_title": "AliExpress Trending 2025: Top Seasonal Gifts & Tech Accessories",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "phone cases",
+              "evidence": "demand for phone cases, screen protectors, chargers, and other tech gadgets remains consistently high",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-quick-flip-products-2025",
+              "source_title": "2025 Trending Quick Flip Products: Electronics, Sneakers & More",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "screen protectors",
+              "evidence": "demand for phone cases, screen protectors, chargers, and other tech gadgets remains consistently high",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-quick-flip-products-2025",
+              "source_title": "2025 Trending Quick Flip Products: Electronics, Sneakers & More",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "power banks",
+              "evidence": "screen protectors, charging cables, power banks, and headphones are top sellers",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-products-to-sell-on-ebay-uk-2025",
+              "source_title": "Trending Products to Sell on eBay UK 2025: Top Picks",
+              "published_date": "2026-12-22"
+            },
+            {
+              "term": "portable juice blenders",
+              "evidence": "portable juice blenders and blue light glasses are trending, catering to on-the-go lifestyles",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/alibaba_top_trending_products",
+              "source_title": "Alibaba Top Trending Products 2025: B2B & Consumer Trends",
+              "published_date": "2026-12-19"
+            },
+            {
+              "term": "blue light glasses",
+              "evidence": "portable juice blenders and blue light glasses are trending, catering to on-the-go lifestyles",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/alibaba_top_trending_products",
+              "source_title": "Alibaba Top Trending Products 2025: B2B & Consumer Trends",
+              "published_date": "2026-12-19"
+            },
+            {
+              "term": "reusable water bottles",
+              "evidence": "eco-friendly items like reusable water bottles, bamboo utensils, and organic apparel",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-quick-flip-products-2025",
+              "source_title": "2025 Trending Quick Flip Products: Electronics, Sneakers & More",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "fitness trackers",
+              "evidence": "increasing demand for products like hearing aids, fitness trackers, and smart home devices that monitor health metrics",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/best-seller-gadgets-new-expensive",
+              "source_title": "Best Seller Gadgets New Expensive 2026",
+              "published_date": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "id": "home-kitchen",
+          "name": "Home & kitchen",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "rotary cheese grater",
+              "evidence": "The SUSTEAS rotary cheese grater, BellaVita Honey Oud fragrance and Snofrid disposable toilet brush lead this week’s creator-friendly picks.",
+              "signal": "mentioned",
+              "source_url": "https://sosial.app/resources/trending-products-week-of-december-21-2026",
+              "source_title": "Trending Products This Week: December 21, 2026 | Sosial",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "disposable toilet brush",
+              "evidence": "The SUSTEAS rotary cheese grater, BellaVita Honey Oud fragrance and Snofrid disposable toilet brush lead this week’s creator-friendly picks.",
+              "signal": "mentioned",
+              "source_url": "https://sosial.app/resources/trending-products-week-of-december-21-2026",
+              "source_title": "Trending Products This Week: December 21, 2026 | Sosial",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "sunscreen serum",
+              "evidence": "The list also includes a sunscreen serum and a spin mop, each paired with a TikTok video showing the exact product.",
+              "signal": "mentioned",
+              "source_url": "https://sosial.app/resources/trending-products-week-of-december-21-2026",
+              "source_title": "Trending Products This Week: December 21, 2026 | Sosial",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "spin mop",
+              "evidence": "The list also includes a sunscreen serum and a spin mop, each paired with a TikTok video showing the exact product.",
+              "signal": "mentioned",
+              "source_url": "https://sosial.app/resources/trending-products-week-of-december-21-2026",
+              "source_title": "Trending Products This Week: December 21, 2026 | Sosial",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "black sesame powder",
+              "evidence": "| 4 | Black Sesame Powder | 12,100 | +272% | Dec 18 |",
+              "signal": "mentioned",
+              "source_url": "https://www.risingtrends.co/trends/cooking-recipes-trends-2027",
+              "source_title": "Cooking & Recipe Trends 2027: Top 50 Rising Now (Updated December 2026)",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "pure titanium cookware",
+              "evidence": "| 6 | Pure Titanium Cookware | 9,900 | +203% | Dec 17 |",
+              "signal": "mentioned",
+              "source_url": "https://www.risingtrends.co/trends/cooking-recipes-trends-2027",
+              "source_title": "Cooking & Recipe Trends 2027: Top 50 Rising Now (Updated December 2026)",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "aluminum alloy frying pan",
+              "evidence": "The query \"aluminum alloy frying pan\" reached a normalized value of 80 in September 2025 1.",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-aluminum-alloy-kitchen-products-2026",
+              "source_title": "Trending Aluminum Alloy Kitchen Products 2026",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "drawer organizer",
+              "evidence": "▪ 25 PCS Clear Plastic Drawer Organizer →",
+              "signal": "mentioned",
+              "source_url": "https://www.youtube.com/watch?v=W5nuFO0LOGk",
+              "source_title": "Popular Home Organization Solutions This Year (Top 5)",
+              "published_date": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "id": "beauty-personal-care",
+          "name": "Beauty & personal care",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "lip balm",
+              "evidence": "Smushy Matte Lip Balm ($9.00) dominate TikTok with viral transformations and tutorials",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/trending-new-arrival-products",
+              "source_title": "Top Trending New Arrival Products for August 2025: AI Tech & Sustainable Finds",
+              "published_date": "2026-12-22"
+            },
+            {
+              "term": "lip gloss",
+              "evidence": "\"Glossy, Hydrating Lip Glosses with Plumping Effects\" also demonstrates growing search interest",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/beauty_trending_us",
+              "source_title": "Beauty Trending US 2025: Top Skincare Innovations & Market Insights",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "anti-aging eye cream",
+              "evidence": "\"Anti-Aging Eye Creams\" had the highest average sales count, particularly in July and August 2025",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/top_trending_beauty_products",
+              "source_title": "Top Trending Beauty Products 2025: Skincare, TikTok Faves & Sustainability",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "skin rejuvenation device",
+              "evidence": "\"Skin rejuvenation devices\" experienced its highest search interest in December 2025",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/top-trending-health-and-beauty-tech-products",
+              "source_title": "Top Trending Health & Beauty Tech Products 2025",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "facial cleansing brush",
+              "evidence": "\"Facial cleansing brushes\" peaked in April (18) and July (14) 2025",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/top-trending-health-and-beauty-tech-products",
+              "source_title": "Top Trending Health & Beauty Tech Products 2025",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "hyaluronic acid serum",
+              "evidence": "Advanced Clinicals Hyaluronic Acid Serum | 10,755 | 4.4 | $8.55",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/beauty-care-top-sellers",
+              "source_title": "Beauty Care Top Sellers: 2024 Trends & Insights",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "retinol serum",
+              "evidence": "Retinol Serum for Face 2.5%, B5 Resurfacing Retinol Serum | 5,516 | $9.07",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/give-me-10-hot-selling-products-in-the-beauty",
+              "source_title": "10 Hot Selling Beauty Products in 2024",
+              "published_date": "2026-12-19"
+            },
+            {
+              "term": "collagen mask",
+              "evidence": "Products like the Biodance Real Deep Collagen Mask and Med",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/beauty_products_trending_on_tiktok",
+              "source_title": "2025 TikTok Beauty Trends: Lip Plumpers, Serums & Y2K Comebacks",
+              "published_date": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "fitness-outdoor",
+          "name": "Fitness & outdoor",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "compression socks",
+              "evidence": "| 1 | Compression Socks | 368,000 | +41% | Dec 15 |",
+              "signal": "mentioned",
+              "source_url": "https://www.risingtrends.co/trends/fitness-trends-2026",
+              "source_title": "Fitness Trends 2027: Top 50 Rising Now (Updated December 2026)",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "kettlebell",
+              "evidence": "| 2 | Kettlebell | 246,000 | +110% | Dec 15 |",
+              "signal": "mentioned",
+              "source_url": "https://www.risingtrends.co/trends/fitness-trends-2026",
+              "source_title": "Fitness Trends 2027: Top 50 Rising Now (Updated December 2026)",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "foam roller",
+              "evidence": "| 6 | Foam Roller | 74,000 | +40% | Dec 15 |",
+              "signal": "mentioned",
+              "source_url": "https://www.risingtrends.co/trends/fitness-trends-2026",
+              "source_title": "Fitness Trends 2027: Top 50 Rising Now (Updated December 2026)",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "resistance bands",
+              "evidence": "- Resistance Bands:\n  - Search volume: 319 (Amazon Trends), avg. rating 4.61 7.",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/trendingsports2023",
+              "source_title": "Trending Sports 2023: Top Activities, Equipment & Global Events",
+              "published_date": "2026-12-19"
+            },
+            {
+              "term": "ankle resistance bands",
+              "evidence": "Ankle Resistance Bands with Cuffs for Women & Men - 3-Level Adjustable Leg & Glute Workout Equipment",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/biz-cheap/fit-low-cost",
+              "source_title": "Fit Low Cost: Trending Fitness Products 2025",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "adjustable dumbbells",
+              "evidence": "- Lifepro Adjustable Dumbbells SetLifepro Adjustable Dumbbells Set$156.51LifePro",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trend-in-economical-gym-machines",
+              "source_title": "Economical Gym Machine Trends: Compact & Smart Solutions for 2025",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "walking pad",
+              "evidence": "I Was Fully Prepared To Call the Trending TikTok Walking Pad a Fad—It’s Seriously Improved My Fitness",
+              "signal": "stated_trending",
+              "source_url": "https://uk.style.yahoo.com/fully-prepared-call-trending-tiktok-140037344.html",
+              "source_title": "I Was Fully Prepared To Call the Trending TikTok Walking Pad a Fad—It’s Seriously Improved My Fitness - Yahoo Life UK",
+              "published_date": "2026-12-17"
+            },
+            {
+              "term": "camping lantern",
+              "evidence": "# camping lantern best sellers",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/camping-lantern-best-sellers",
+              "source_title": "Camping Lantern Best Sellers 2025: Top Picks",
+              "published_date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "pet-supplies",
+          "name": "Pet supplies",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "automatic pet feeder",
+              "evidence": "Automatic Pet Feeders: Interest in \"automatic pet feeders\" is more sporadic, with notable spikes in September 2025 and December 2025/January 2026",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-pet-products-on-shopify-2025",
+              "source_title": "Trending Pet Products on Shopify 2025",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "pet travel carrier",
+              "evidence": "Pet Travel Carriers: \"Pet travel carriers\" show a late surge in interest, primarily in December 2025 and January 2026",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-pet-products-on-shopify-2025",
+              "source_title": "Trending Pet Products on Shopify 2025",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "pet water fountain",
+              "evidence": "Search interest for \"pet water fountain automatic\" shows fluctuations but generally indicates consistent demand, with a notable peak in April 2026",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-pet-water-products-2026",
+              "source_title": "Trending Pet Water Products 2026: Smart & Sustainable",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "pet GPS tracker",
+              "evidence": "\"Pet GPS tracker\" also saw a notable increase in September 2025, reaching a value of 30",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-drop-shipping-products-for-pets-in-2026",
+              "source_title": "Trending Drop Shipping Products for Pets in 2026",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "pet grooming brush",
+              "evidence": "\"Pet grooming brush\" maintains a lower, more stable search interest throughout the period",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-drop-shipping-products-for-pets-in-2026",
+              "source_title": "Trending Drop Shipping Products for Pets in 2026",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "slow feeder dog bowl",
+              "evidence": "The best-selling Pet Supplies product on TikTok Shop US in the 30 days to 17 December was the Yipetor Slow Feeder Dog Bowl - Built-in Rolling Ball for Anxiety & Stress Relief",
+              "signal": "stated_trending",
+              "source_url": "https://rapidtok.com/resources/tiktok-shop-top-products/pet-supplies",
+              "source_title": "Top 50 Pet Supplies Products on TikTok Shop US, Last 30 Days · RapidTok",
+              "published_date": "2026-12-19"
+            },
+            {
+              "term": "pet nail clipper",
+              "evidence": "Pet Nail Clippers with Light | 4.3 | 128 | $13.61 | $2.53",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/pet-nail-clipper-best-sellers",
+              "source_title": "Pet Nail Clipper Best Sellers 2025: Top Picks for Pets",
+              "published_date": "2026-12-19"
+            },
+            {
+              "term": "pet costume",
+              "evidence": "The problem: Pet costumes are often uncomfortable or ill-fitting.",
+              "signal": "mentioned",
+              "source_url": "https://www.sellthetrend.com/niche/seasonal",
+              "source_title": "Best Trending Seasonal Products to Dropship (Weekly Updated List) | Sell The Trend",
+              "published_date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "market": "id-ID",
+      "categories": [
+        {
+          "id": "elektronik-aksesoris",
+          "name": "Elektronik & aksesoris",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 1,
+          "rejected_reasons": {
+            "term_not_in_evidence": 1
+          },
+          "terms": [
+            {
+              "term": "charger GaN multiport",
+              "evidence": "kategori yang paling menarik saat ini adalah charger GaN multiport.",
+              "signal": "mentioned",
+              "source_url": "https://www.sandyflagship.com/artikel/daftar-harga-aksesoris-hp-desember-2026-charger-casing-tempered-glass",
+              "source_title": "Daftar Harga Aksesoris HP Desember 2026: Charger, Casing & Tempered Glass — Sandy Flagship Store",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "tempered glass",
+              "evidence": "Daftar Harga Aksesoris HP Desember 2026: Charger, Casing & Tempered Glass",
+              "signal": "mentioned",
+              "source_url": "https://www.sandyflagship.com/artikel/daftar-harga-aksesoris-hp-desember-2026-charger-casing-tempered-glass",
+              "source_title": "Daftar Harga Aksesoris HP Desember 2026: Charger, Casing & Tempered Glass — Sandy Flagship Store",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "power bank",
+              "evidence": "Power Bank 15000mAh with Built-in Cable",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/id/produk-terlaris-shopee-indonesia-2025",
+              "source_title": "Produk Terlaris Shopee Indonesia 2025: Tren & Rekomendasi",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "kamera pengawasan rumah",
+              "evidence": "produk kesehatan dan kebugaran seperti tracker fitness dan kamera pengawasan rumah juga menunjukkan tren positif",
+              "signal": "stated_trending",
+              "source_url": "https://www.accio.com/business/id/produk-online-terlaris-di-indonesia",
+              "source_title": "Produk Online Terlaris di Indonesia 2026",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "earphone AI",
+              "evidence": "termasuk earphone AI yang merekam hingga sembilan jam",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/detikinet/posts/anker-memperkenalkan-gadget-baru-untuk-2027-termasuk-earphone-ai-yang-merekam-hi/1616938643806791",
+              "source_title": "detikinet on Facebook: \"Anker memperkenalkan gadget baru untuk 2027, termasuk earphone AI yang merekam hingga sembilan jam. …\"",
+              "published_date": "2026-12-17"
+            },
+            {
+              "term": "earbuds clip-on",
+              "evidence": "Infinix resmi meluncurkan Infinix ZCLIP 2 Pro earbuds clip-on yang nggak masuk ke liang telinga.",
+              "signal": "mentioned",
+              "source_url": "https://www.facebook.com/gamestify.id/posts/infinix-resmi-meluncurkan-infinix-zclip-2-pro-earbuds-clip-on-yang-nggak-masuk-k/122182917218666302",
+              "source_title": "Gamestify ID on Facebook: \"Infinix resmi meluncurkan Infinix ZCLIP 2 Pro earbuds clip-on yang nggak masuk ke liang telinga. Pem…\"",
+              "published_date": "2026-12-17"
+            },
+            {
+              "term": "smartwatch",
+              "evidence": "## 1. Smartwatch untuk Pantau Aktivitas Harian",
+              "signal": "mentioned",
+              "source_url": "https://jete.id/gadget-untuk-gaya-hidup-sehat",
+              "source_title": "7 Gadget untuk Gaya Hidup Sehat yang Wajib Kamu Miliki",
+              "published_date": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "kecantikan",
+          "name": "Kecantikan & perawatan diri",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "PDRN",
+              "evidence": "PDRN, ingredients yang semakin populer dalam dunia skincare",
+              "signal": "stated_trending",
+              "source_url": "https://rri.co.id/gunung-sitoli/kesehatan/2999137/beauty-wrapped-2026-lima-tren-kecantikan-paling-banyak-dibicarakan",
+              "source_title": "Beauty Wrapped 2026: Lima Tren Kecantikan Paling Banyak Dibicarakan - RRI.co.id",
+              "published_date": "2026-12-21"
+            },
+            {
+              "term": "skin booster",
+              "evidence": "Salah satu produk yang ramai dibicarakan saat ini adalah skin booster bernama Elravie Re2O.",
+              "signal": "mentioned",
+              "source_url": "https://www.abc.net.au/indonesian/2026-12-18/skin-booster-dari-jaringan-kulit-manusia/107483440",
+              "source_title": "Keamanan 'Skin Booster Kulit Mayat' yang Ramai di Indonesia Dipertanyakan - ABC News",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "hybrid makeup",
+              "evidence": "5 Tren Kecantikan yang Jadi Sorotan Sepanjang 2026, PDRN Hingga Hybrid Makeup!",
+              "signal": "stated_trending",
+              "source_url": "https://www.viva.co.id/gaya-hidup/1951861-5-tren-kecantikan-yang-jadi-sorotan-sepanjang-2026-pdrn-hingga-hybrid-makeup",
+              "source_title": "5 Tren Kecantikan yang Jadi Sorotan Sepanjang 2026, PDRN Hingga Hybrid Makeup!",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "pelembap wajah",
+              "evidence": "Intip 10 Pelembap Wajah Terlaris di Shopee Q3 2026, Siapa yang Paling Slay?",
+              "signal": "stated_trending",
+              "source_url": "https://www.medcom.id/gaya/beauty/VNxAER8b-intip-10-pelembap-wajah-terlaris-di-shopee-q3-2026-siapa-yang-paling-slay",
+              "source_title": "Intip 10 Pelembap Wajah Terlaris di Shopee Q3 2026, Siapa yang Paling Slay?",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "body lotion",
+              "evidence": "Vaseline, Merek \"Body Lotion\" Terlaris di Shopee Indonesia Kuartal III 2026",
+              "signal": "stated_trending",
+              "source_url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b236d185db4d/vaseline-merek-body-lotion-terlaris-di-shopee-indonesia-kuartal-iii-2026",
+              "source_title": "Vaseline, Merek \"Body Lotion\" Terlaris di Shopee Indonesia Kuartal III 2026",
+              "published_date": "2026-12-17"
+            },
+            {
+              "term": "body butter",
+              "evidence": "10 Merek Body Lotion & Body Butter dengan Pangsa Pasar Terbesar di Shopee Indonesia (Kuartal III 2026)",
+              "signal": "mentioned",
+              "source_url": "https://databoks.katadata.co.id/produk-konsumen/statistik/6b236d185db4d/vaseline-merek-body-lotion-terlaris-di-shopee-indonesia-kuartal-iii-2026",
+              "source_title": "Vaseline, Merek \"Body Lotion\" Terlaris di Shopee Indonesia Kuartal III 2026",
+              "published_date": "2026-12-17"
+            },
+            {
+              "term": "ice cream body scrub",
+              "evidence": "Ada juga inovasi produk dengan tekstur unik, seperti ice cream body scrub dan serum burst lotion",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/p/DhK-CeAgRjy",
+              "source_title": "kumparanWOMAN on Instagram: \"Tahun 2026, dunia hair and body care diramaikan berbagai tren perawatan yang menarik untuk dicoba. M…\"",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "serum burst lotion",
+              "evidence": "Ada juga inovasi produk dengan tekstur unik, seperti ice cream body scrub dan serum burst lotion",
+              "signal": "mentioned",
+              "source_url": "https://www.instagram.com/p/DhK-CeAgRjy",
+              "source_title": "kumparanWOMAN on Instagram: \"Tahun 2026, dunia hair and body care diramaikan berbagai tren perawatan yang menarik untuk dicoba. M…\"",
+              "published_date": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "rumah-tangga",
+          "name": "Rumah tangga",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "kulkas 2 pintu",
+              "evidence": "Mengapa Kulkas 2 Pintu Menjadi Pilihan Terlaris?",
+              "signal": "stated_trending",
+              "source_url": "https://markethac.id/report-news/news/10-merek-kulkas-terlaris-di-indonesia-2026",
+              "source_title": "10 Merek Kulkas Terlaris di Indonesia 2026, Sharp Berkuasa? | Markethac",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "mesin cuci",
+              "evidence": "sejumlah barang elektronik lagi kena potongan harga, termasuk mesin cuci dan kulkas.",
+              "signal": "mentioned",
+              "source_url": "https://www.cnnindonesia.com/ekonomi/20261218110835-97-1440383/dapatkan-mesin-cuci-kulkas-harga-diskon-di-transmart-full-day-sale",
+              "source_title": "Dapatkan Mesin Cuci & Kulkas Harga Diskon di Transmart Full Day Sale",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "oven listrik",
+              "evidence": "Oven listrik memungkinkan proses pemanggangan berlangsung lebih teratur, sementara kulkas dan freezer membantu menjaga bahan baku tetap segar.",
+              "signal": "mentioned",
+              "source_url": "https://jembo.co.id/id/blog/berawal-dari-dapur-rumah-kini-jadi-bisnis-peralatan-listrik-ikut-mengubah-cara-orang-berwirausaha/berawal-dari-dapur-rumah-kini-jadi-bisnis-peralatan-listrik-ikut-mengubah-cara-orang-berwirausaha",
+              "source_title": "Berawal dari Dapur Rumah, Kini Jadi Bisnis! Peralatan Listrik Ikut Mengubah Cara Orang Berwirausaha Banyak bisnis yang kita kenal hari ini ternyata berawal dari dapur rumah. Ada yang memulai usaha roti dengan oven kecil, menerima pesanan makanan dari tetangga, atau meracik kopi untuk dijual kepada teman dan keluarga. Awalnya, semua dikerjakan dalam jumlah terbatas. Namun, ketika pesanan mulai bertambah, cara kerja pun ikut berubah. Peralatan dapur sederhana mulai dilengkapi dengan berbagai alat listrik yang membuat proses produksi lebih cepat, praktis, dan konsisten. - PT. Jembo Cable",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "mixer listrik",
+              "evidence": "Dalam usaha roti dan kue, misalnya, mixer listrik membantu mengolah adonan dengan lebih mudah.",
+              "signal": "mentioned",
+              "source_url": "https://jembo.co.id/id/blog/berawal-dari-dapur-rumah-kini-jadi-bisnis-peralatan-listrik-ikut-mengubah-cara-orang-berwirausaha/berawal-dari-dapur-rumah-kini-jadi-bisnis-peralatan-listrik-ikut-mengubah-cara-orang-berwirausaha",
+              "source_title": "Berawal dari Dapur Rumah, Kini Jadi Bisnis! Peralatan Listrik Ikut Mengubah Cara Orang Berwirausaha Banyak bisnis yang kita kenal hari ini ternyata berawal dari dapur rumah. Ada yang memulai usaha roti dengan oven kecil, menerima pesanan makanan dari tetangga, atau meracik kopi untuk dijual kepada teman dan keluarga. Awalnya, semua dikerjakan dalam jumlah terbatas. Namun, ketika pesanan mulai bertambah, cara kerja pun ikut berubah. Peralatan dapur sederhana mulai dilengkapi dengan berbagai alat listrik yang membuat proses produksi lebih cepat, praktis, dan konsisten. - PT. Jembo Cable",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "kompor listrik",
+              "evidence": "Rice cooker berkapasitas besar, blender, food processor, hingga kompor listrik dapat membantu menyiapkan makanan dalam jumlah lebih banyak",
+              "signal": "mentioned",
+              "source_url": "https://jembo.co.id/id/blog/berawal-dari-dapur-rumah-kini-jadi-bisnis-peralatan-listrik-ikut-mengubah-cara-orang-berwirausaha/berawal-dari-dapur-rumah-kini-jadi-bisnis-peralatan-listrik-ikut-mengubah-cara-orang-berwirausaha",
+              "source_title": "Berawal dari Dapur Rumah, Kini Jadi Bisnis! Peralatan Listrik Ikut Mengubah Cara Orang Berwirausaha Banyak bisnis yang kita kenal hari ini ternyata berawal dari dapur rumah. Ada yang memulai usaha roti dengan oven kecil, menerima pesanan makanan dari tetangga, atau meracik kopi untuk dijual kepada teman dan keluarga. Awalnya, semua dikerjakan dalam jumlah terbatas. Namun, ketika pesanan mulai bertambah, cara kerja pun ikut berubah. Peralatan dapur sederhana mulai dilengkapi dengan berbagai alat listrik yang membuat proses produksi lebih cepat, praktis, dan konsisten. - PT. Jembo Cable",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "storage box",
+              "evidence": "Storage box dengan berbagai ukuran, mulai dari 1,9 liter, 3,8 liter, 7 li",
+              "signal": "mentioned",
+              "source_url": "https://www.cnbcindonesia.com/news/20261219160259-4-795642/serbu-transmart-full-day-sale-balik-lagi-ada-diskon-hingga-50---20",
+              "source_title": "Serbu! Transmart Full Day Sale Balik Lagi, Ada Diskon Hingga 50% + 20%",
+              "published_date": "2026-12-19"
+            },
+            {
+              "term": "furnitur multifungsi",
+              "evidence": "Furnitur multifungsi, sistem penyimpanan praktis, dan pemanfaatan area secara optimal berpotensi menjadi perhatian dalam perkembangan desain interior pada 2027.",
+              "signal": "mentioned",
+              "source_url": "https://www.merahputih.com/post/read/tren-interior-2027-rumah-multifungsi-ikea-indonesia",
+              "source_title": "Tren Interior 2027: Rumah Multifungsi Makin Dibutuhkan - MerahPutih",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "peralatan masak multifungsi",
+              "evidence": "peralatan masak multifungsi bisa menjadi pilihan untuk membuat kegiatan di dapur lebih praktis.",
+              "signal": "mentioned",
+              "source_url": "https://timesindonesia.co.id/news-commerce/623220/cara-praktis-memasak-tanpa-ribet",
+              "source_title": "Cara Praktis Memasak Tanpa Ribet - TIMES Indonesia",
+              "published_date": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "id": "fashion",
+          "name": "Fashion",
+          "status": "ok",
+          "sources_seen": 20,
+          "rejected_terms": 0,
+          "rejected_reasons": {},
+          "terms": [
+            {
+              "term": "celana chino",
+              "evidence": "Tren Fashion Pria yang Diprediksi Populer pada 2027, Celana Chino hingga Jaket Suede",
+              "signal": "stated_trending",
+              "source_url": "https://lifestyle.kompas.com/read/2026/12/20/210300420/3-cara-pria-temukan-gaya-berpakaian-yang-cocok-mulai-dari-nyaman?source=wp_terkini",
+              "source_title": "3 Cara Pria Temukan Gaya Berpakaian yang Cocok, Mulai dari Nyaman",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "jaket suede",
+              "evidence": "Tren Fashion Pria yang Diprediksi Populer pada 2027, Celana Chino hingga Jaket Suede",
+              "signal": "stated_trending",
+              "source_url": "https://lifestyle.kompas.com/read/2026/12/20/210300420/3-cara-pria-temukan-gaya-berpakaian-yang-cocok-mulai-dari-nyaman?source=wp_terkini",
+              "source_title": "3 Cara Pria Temukan Gaya Berpakaian yang Cocok, Mulai dari Nyaman",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "baju lebaran pria",
+              "evidence": "tren baju lebaran pria 2027",
+              "signal": "stated_trending",
+              "source_url": "https://www.instagram.com/p/DhHLDWZAYeW",
+              "source_title": "Pandemic Talks on Instagram: \"tren baju lebaran pria 2027\"",
+              "published_date": "2026-12-19"
+            },
+            {
+              "term": "baju lebaran remaja",
+              "evidence": "Menampilkan 7.974 produk untuk\n\n\"baju lebaran remaja\"",
+              "signal": "mentioned",
+              "source_url": "https://www.tokopedia.com/find/baju-lebaran-remaja",
+              "source_title": "Baju Lebaran Remaja Harga Murah Model Kekinian Desember 2026 - Tokopedia",
+              "published_date": "2026-12-17"
+            },
+            {
+              "term": "tas rajut",
+              "evidence": "Salah satunya adalah tas rajut.",
+              "signal": "mentioned",
+              "source_url": "https://momsmoney.kontan.co.id/news/moms-produk-tas-rajut-kini-sudah-bisa-tembus-pasar-global-lo?source=home_momsmoney",
+              "source_title": "Moms Produk Tas Rajut Kini Sudah Bisa Tembus Pasar Global Lo",
+              "published_date": "2026-12-20"
+            },
+            {
+              "term": "ready to wear hijab",
+              "evidence": "# ready to wear hijab best sellers",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/ready-to-wear-hijab-best-sellers",
+              "source_title": "Ready to Wear Hijab Best Sellers 2025",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "abaya",
+              "evidence": "Google search trends for \"Islamic abaya\" and \"Islamic hijab\" indicate consistent interest in these key Islamic dress items",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-islamic-dress-designs-2026",
+              "source_title": "Trending Islamic Dress Designs 2026",
+              "published_date": "2026-12-18"
+            },
+            {
+              "term": "hijab",
+              "evidence": "Google search trends for \"Islamic abaya\" and \"Islamic hijab\" indicate consistent interest in these key Islamic dress items",
+              "signal": "mentioned",
+              "source_url": "https://www.accio.com/business/trending-islamic-dress-designs-2026",
+              "source_title": "Trending Islamic Dress Designs 2026",
+              "published_date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
