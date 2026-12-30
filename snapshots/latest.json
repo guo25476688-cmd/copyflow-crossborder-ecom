@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T08:16:52.203Z",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:51:53.900Z",
   "label": "趋势词快照",
   "note": "仅表示这些词在近期公开网页的搜索结果中出现过，不代表搜索量、销量或增长趋势；使用前请自行判断。",
   "provider": {
@@ -20,7 +20,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: d03b150f-90ca-4031-9907-de07069ec2b7)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 8ef27731-e3cf-494b-b9ea-b38a6398186b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         },
         {
           "id": "home-kitchen",
@@ -30,7 +30,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 4931f3f7-4a2f-4ae6-a643-1a5f152d60b4)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 1d1c2d4b-875d-415e-a615-a37d96eb7808)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         },
         {
           "id": "beauty-personal-care",
@@ -40,7 +40,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: ee827d7e-6673-42cf-afb4-b3f19c861598)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 77e49be8-5747-4e90-8fde-df134e4de571)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         },
         {
           "id": "fitness-outdoor",
@@ -50,7 +50,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: ad6dec28-104f-4396-b48f-143e969504fe)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 2bdfd365-b62d-48a3-85d6-ae50d4e206b6)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         },
         {
           "id": "pet-supplies",
@@ -60,7 +60,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 090a4444-9d49-433a-a53c-f6c7028fa0fd)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 9c795b20-dcf5-46ab-8cde-def7b5880e43)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         }
       ]
     },
@@ -75,7 +75,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 18649cc8-1e36-40d7-b362-7594e7258986)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: aa5d445d-af5d-4d94-8351-def849c18096)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         },
         {
           "id": "kecantikan",
@@ -85,7 +85,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 7566944d-26e3-4e73-8621-369b19b604ae)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: fb2e5158-5a60-4ef8-88d7-c8ce594a8bfe)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         },
         {
           "id": "rumah-tangga",
@@ -95,7 +95,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 2a12eb69-8410-4cb1-ab50-5a882ff1eacc)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 79482559-2244-4a81-b9fa-e9effa9d0989)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         },
         {
           "id": "fashion",
@@ -105,7 +105,7 @@
           "rejected_terms": 0,
           "rejected_reasons": {},
           "terms": [],
-          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: f7732c67-adea-4eaa-bb51-12410349a503)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
+          "error": "DeepSeek 402：{\"error\":{\"message\":\"Insufficient Balance (request_id: 4b53ab3d-0ac5-4409-b630-a2d92b5869c2)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}"
         }
       ]
     }
